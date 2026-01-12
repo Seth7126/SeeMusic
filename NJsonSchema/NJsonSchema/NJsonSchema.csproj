@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{717321A0-FB37-47BC-B2CB-563FE6BEFC8F}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>NJsonSchema</RootNamespace>
+    <AssemblyName>NJsonSchema</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Il2CppInterop.Common" />
+    <Reference Include="Il2CppInterop.Runtime" />
+    <Reference Include="Il2Cppmscorlib">
+      <HintPath>..\..\Il2Cppmscorlib.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppSystem">
+      <HintPath>..\..\Il2CppSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppSystem.Core">
+      <HintPath>..\..\Il2CppSystem.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Namotion.Reflection">
+      <HintPath>..\..\Namotion.Reflection.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\..\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Annotations\IJsonSchemaExtensionDataAttribute.cs" />
+    <Compile Include="Annotations\ItemsCanBeNullAttribute.cs" />
+    <Compile Include="Annotations\JsonSchemaAttribute.cs" />
+    <Compile Include="Annotations\JsonSchemaIgnoreAttribute.cs" />
+    <Compile Include="Annotations\JsonSchemaPatternPropertiesAttribute.cs" />
+    <Compile Include="Annotations\JsonSchemaTypeAttribute.cs" />
+    <Compile Include="Annotations\MultipleOfAttribute.cs" />
+    <Compile Include="Collections\ObservableDictionary.cs" />
+    <Compile Include="ConversionUtilities.cs" />
+    <Compile Include="Converters\JsonInheritanceAttribute.cs" />
+    <Compile Include="Converters\JsonInheritanceConverter.cs" />
+    <Compile Include="DefaultTypeNameGenerator.cs" />
+    <Compile Include="EnumExtensions.cs" />
+    <Compile Include="ExtensionDataDeserializationConverter.cs" />
+    <Compile Include="Generation\DefaultReflectionService.cs" />
+    <Compile Include="Generation\DefaultSchemaNameGenerator.cs" />
+    <Compile Include="Generation\EnumHandling.cs" />
+    <Compile Include="Generation\IReflectionService.cs" />
+    <Compile Include="Generation\ISchemaNameGenerator.cs" />
+    <Compile Include="Generation\ISchemaProcessor.cs" />
+    <Compile Include="Generation\IXmlDocsSettings.cs" />
+    <Compile Include="Generation\JsonSchemaGenerator.cs" />
+    <Compile Include="Generation\JsonSchemaGeneratorSettings.cs" />
+    <Compile Include="Generation\JsonSchemaResolver.cs" />
+    <Compile Include="Generation\JsonTypeDescription.cs" />
+    <Compile Include="Generation\PropertyNameHandling.cs" />
+    <Compile Include="Generation\ReferenceTypeNullHandling.cs" />
+    <Compile Include="Generation\SchemaProcessorContext.cs" />
+    <Compile Include="Generation\SystemTextJsonUtilities.cs" />
+    <Compile Include="Generation\TypeMappers\ITypeMapper.cs" />
+    <Compile Include="Generation\TypeMappers\TypeMapperContext.cs" />
+    <Compile Include="Generation\XmlDocsSettingsExtensions.cs" />
+    <Compile Include="IDocumentPathProvider.cs" />
+    <Compile Include="IJsonExtensionObject.cs" />
+    <Compile Include="Infrastructure\IgnoreEmptyCollectionsContractResolver.cs" />
+    <Compile Include="Infrastructure\JsonSchemaSerialization.cs" />
+    <Compile Include="Infrastructure\PropertyRenameAndIgnoreSerializerContractResolver.cs" />
+    <Compile Include="Infrastructure\TypeExtensions.cs" />
+    <Compile Include="Infrastructure\XmlObjectExtension.cs" />
+    <Compile Include="ITypeNameGenerator.cs" />
+    <Compile Include="JsonObjectType.cs" />
+    <Compile Include="JsonPathUtilities.cs" />
+    <Compile Include="JsonSchema.cs" />
+    <Compile Include="JsonSchemaAppender.cs" />
+    <Compile Include="JsonSchemaProperty.cs" />
+    <Compile Include="JsonSchemaReferenceUtilities.cs" />
+    <Compile Include="JsonXmlObject.cs" />
+    <Compile Include="ObservableCollectionExtensions.cs" />
+    <Compile Include="OpenApiDiscriminator.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="References\IJsonReference.cs" />
+    <Compile Include="References\IJsonReferenceBase.cs" />
+    <Compile Include="References\JsonReferenceBase.cs" />
+    <Compile Include="References\JsonReferenceExtensions.cs" />
+    <Compile Include="SchemaType.cs" />
+    <Compile Include="Visitors\JsonReferenceVisitorBase.cs" />
+    <Compile Include="_PrivateImplementationDetails_.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

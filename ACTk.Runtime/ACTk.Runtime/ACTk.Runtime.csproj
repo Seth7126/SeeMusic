@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{E7786D5E-8D8F-45B1-A2FA-9980A5DF4730}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CodeStage.AntiCheat</RootNamespace>
+    <AssemblyName>ACTk.Runtime</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Il2CppInterop.Common" />
+    <Reference Include="Il2CppInterop.Runtime" />
+    <Reference Include="Il2Cppmscorlib">
+      <HintPath>..\..\Il2Cppmscorlib.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppSystem">
+      <HintPath>..\..\Il2CppSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>..\..\UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>..\..\UnityEngine.UnityWebRequestModule.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Common\ACTkByte16.cs" />
+    <Compile Include="Common\ACTkByte4.cs" />
+    <Compile Include="Common\ACTkByte8.cs" />
+    <Compile Include="Common\ACTkConstants.cs" />
+    <Compile Include="Common\ContainerHolder.cs" />
+    <Compile Include="Common\KeepAliveBehaviour.cs" />
+    <Compile Include="Detectors\ACTkDetectorBase.cs" />
+    <Compile Include="Detectors\InjectionDetector.cs" />
+    <Compile Include="Detectors\ObscuredCheatingDetector.cs" />
+    <Compile Include="Detectors\SpeedHackDetector.cs" />
+    <Compile Include="Detectors\TimeCheatingDetector.cs" />
+    <Compile Include="Detectors\WallHackDetector.cs" />
+    <Compile Include="Genuine\CodeHash\BaseWorker.cs" />
+    <Compile Include="Genuine\CodeHash\BuildHashes.cs" />
+    <Compile Include="Genuine\CodeHash\CodeHashGenerator.cs" />
+    <Compile Include="Genuine\CodeHash\FileFilter.cs" />
+    <Compile Include="Genuine\CodeHash\FileHash.cs" />
+    <Compile Include="Genuine\CodeHash\HashGeneratorResult.cs" />
+    <Compile Include="Genuine\CodeHash\HashGeneratorResultHandler.cs" />
+    <Compile Include="Genuine\CodeHash\ICodeHashGenerator.cs" />
+    <Compile Include="Genuine\CodeHash\SHA1Wrapper.cs" />
+    <Compile Include="Genuine\CodeHash\StandaloneWindowsWorker.cs" />
+    <Compile Include="ObscuredTypes\IObscuredType.cs" />
+    <Compile Include="ObscuredTypes\ObscuredBool.cs" />
+    <Compile Include="ObscuredTypes\ObscuredByte.cs" />
+    <Compile Include="ObscuredTypes\ObscuredChar.cs" />
+    <Compile Include="ObscuredTypes\ObscuredDecimal.cs" />
+    <Compile Include="ObscuredTypes\ObscuredDouble.cs" />
+    <Compile Include="ObscuredTypes\ObscuredFloat.cs" />
+    <Compile Include="ObscuredTypes\ObscuredInt.cs" />
+    <Compile Include="ObscuredTypes\ObscuredLong.cs" />
+    <Compile Include="ObscuredTypes\ObscuredQuaternion.cs" />
+    <Compile Include="ObscuredTypes\ObscuredSByte.cs" />
+    <Compile Include="ObscuredTypes\ObscuredShort.cs" />
+    <Compile Include="ObscuredTypes\ObscuredString.cs" />
+    <Compile Include="ObscuredTypes\ObscuredUInt.cs" />
+    <Compile Include="ObscuredTypes\ObscuredULong.cs" />
+    <Compile Include="ObscuredTypes\ObscuredUShort.cs" />
+    <Compile Include="ObscuredTypes\ObscuredVector2.cs" />
+    <Compile Include="ObscuredTypes\ObscuredVector2Int.cs" />
+    <Compile Include="ObscuredTypes\ObscuredVector3.cs" />
+    <Compile Include="ObscuredTypes\ObscuredVector3Int.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Storage\ObscuredPrefs.cs" />
+    <Compile Include="Time\SpeedHackProofTime.cs" />
+    <Compile Include="Utils\Base64Utils.cs" />
+    <Compile Include="Utils\RandomUtils.cs" />
+    <Compile Include="Utils\StringUtils.cs" />
+    <Compile Include="Utils\ThreadSafeRandom.cs" />
+    <Compile Include="Utils\TimeUtils.cs" />
+    <Compile Include="Utils\xxHash.cs" />
+    <Compile Include="_PrivateImplementationDetails_.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

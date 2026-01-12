@@ -1,0 +1,132 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{7F749F0E-8652-434A-8225-87EA691E9A6D}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>NatML.Runtime</RootNamespace>
+    <AssemblyName>NatML.Runtime</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Il2CppInterop.Common" />
+    <Reference Include="Il2CppInterop.Runtime" />
+    <Reference Include="Il2Cppmscorlib">
+      <HintPath>..\..\Il2Cppmscorlib.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppSystem.Net.Http">
+      <HintPath>..\..\Il2CppSystem.Net.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>..\..\UnityEngine.AudioModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>..\..\UnityEngine.UnityWebRequestModule.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Il2CppMicrosoft\CodeAnalysis\EmbeddedAttribute.cs" />
+    <Compile Include="Il2CppSystem\Runtime\CompilerServices\IsUnmanagedAttribute.cs" />
+    <Compile Include="Il2CppSystem\Runtime\CompilerServices\NullableAttribute.cs" />
+    <Compile Include="Il2CppSystem\Runtime\CompilerServices\NullableContextAttribute.cs" />
+    <Compile Include="NatML\API\Graph\DotNetClient.cs" />
+    <Compile Include="NatML\API\Graph\GraphRequest.cs" />
+    <Compile Include="NatML\API\Graph\GraphResponse.cs" />
+    <Compile Include="NatML\API\Graph\IGraphClient.cs" />
+    <Compile Include="NatML\API\Graph\PreserveAttribute.cs" />
+    <Compile Include="NatML\API\Graph\UnityGraphClient.cs" />
+    <Compile Include="NatML\API\NatMLClient.cs" />
+    <Compile Include="NatML\API\Services\ArchivePredictorInput.cs" />
+    <Compile Include="NatML\API\Services\CreateGraphInput.cs" />
+    <Compile Include="NatML\API\Services\CreatePredictorInput.cs" />
+    <Compile Include="NatML\API\Services\CreatePredictorSessionInput.cs" />
+    <Compile Include="NatML\API\Services\CreateUploadURLInput.cs" />
+    <Compile Include="NatML\API\Services\DeleteGraphInput.cs" />
+    <Compile Include="NatML\API\Services\DeletePredictorInput.cs" />
+    <Compile Include="NatML\API\Services\GraphService.cs" />
+    <Compile Include="NatML\API\Services\PredictorInput.cs" />
+    <Compile Include="NatML\API\Services\PredictorService.cs" />
+    <Compile Include="NatML\API\Services\PredictorSessionService.cs" />
+    <Compile Include="NatML\API\Services\PredictorsInput.cs" />
+    <Compile Include="NatML\API\Services\PublishPredictorInput.cs" />
+    <Compile Include="NatML\API\Services\StorageService.cs" />
+    <Compile Include="NatML\API\Services\UpdatePredictorInput.cs" />
+    <Compile Include="NatML\API\Services\UserInput.cs" />
+    <Compile Include="NatML\API\Services\UserService.cs" />
+    <Compile Include="NatML\API\Types\AccessMode.cs" />
+    <Compile Include="NatML\API\Types\AspectMode.cs" />
+    <Compile Include="NatML\API\Types\AudioFormat.cs" />
+    <Compile Include="NatML\API\Types\Dtype.cs" />
+    <Compile Include="NatML\API\Types\Graph.cs" />
+    <Compile Include="NatML\API\Types\GraphFormat.cs" />
+    <Compile Include="NatML\API\Types\GraphStatus.cs" />
+    <Compile Include="NatML\API\Types\License.cs" />
+    <Compile Include="NatML\API\Types\Normalization.cs" />
+    <Compile Include="NatML\API\Types\Predictor.cs" />
+    <Compile Include="NatML\API\Types\PredictorSession.cs" />
+    <Compile Include="NatML\API\Types\PredictorStatus.cs" />
+    <Compile Include="NatML\API\Types\Profile.cs" />
+    <Compile Include="NatML\API\Types\Tag.cs" />
+    <Compile Include="NatML\API\Types\TypeExtensions.cs" />
+    <Compile Include="NatML\API\Types\UploadType.cs" />
+    <Compile Include="NatML\API\Types\User.cs" />
+    <Compile Include="NatML\Features\IMLCloudFeature.cs" />
+    <Compile Include="NatML\Features\IMLEdgeFeature.cs" />
+    <Compile Include="NatML\Features\MLArrayFeature.cs" />
+    <Compile Include="NatML\Features\MLAudioFeature.cs" />
+    <Compile Include="NatML\Features\MLCloudFeature.cs" />
+    <Compile Include="NatML\Features\MLDepthFeature.cs" />
+    <Compile Include="NatML\Features\MLEdgeFeature.cs" />
+    <Compile Include="NatML\Features\MLImageFeature.cs" />
+    <Compile Include="NatML\Features\MLStringFeature.cs" />
+    <Compile Include="NatML\Features\MLVideoFeature.cs" />
+    <Compile Include="NatML\IMLPredictor.cs" />
+    <Compile Include="NatML\Internal\NatML.cs" />
+    <Compile Include="NatML\Internal\NatMLSettings.cs" />
+    <Compile Include="NatML\MLAsyncPredictor.cs" />
+    <Compile Include="NatML\MLEdgeModel.cs" />
+    <Compile Include="NatML\MLFeature.cs" />
+    <Compile Include="NatML\MLFeatureCollection.cs" />
+    <Compile Include="NatML\MLFeatureType.cs" />
+    <Compile Include="NatML\MLModel.cs" />
+    <Compile Include="NatML\MLModelData.cs" />
+    <Compile Include="NatML\MLPredictorExtensions.cs" />
+    <Compile Include="NatML\MLUnityExtensions.cs" />
+    <Compile Include="NatML\Types\MLArrayType.cs" />
+    <Compile Include="NatML\Types\MLAudioType.cs" />
+    <Compile Include="NatML\Types\MLImageType.cs" />
+    <Compile Include="NatML\Types\MLStringType.cs" />
+    <Compile Include="NatML\Types\MLVideoType.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="_PrivateImplementationDetails_.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,153 @@
+﻿using System;
+
+namespace MidiPlayerTK
+{
+	// Token: 0x02000318 RID: 792
+	public enum MPTKController : byte
+	{
+		// Token: 0x0400739F RID: 29599
+		BankSelectMsb,
+		// Token: 0x040073A0 RID: 29600
+		Modulation,
+		// Token: 0x040073A1 RID: 29601
+		BreathController,
+		// Token: 0x040073A2 RID: 29602
+		FootController = 4,
+		// Token: 0x040073A3 RID: 29603
+		PORTAMENTO_TIME_MSB,
+		// Token: 0x040073A4 RID: 29604
+		DATA_ENTRY_MSB,
+		// Token: 0x040073A5 RID: 29605
+		VOLUME_MSB,
+		// Token: 0x040073A6 RID: 29606
+		BALANCE_MSB,
+		// Token: 0x040073A7 RID: 29607
+		Pan = 10,
+		// Token: 0x040073A8 RID: 29608
+		Expression,
+		// Token: 0x040073A9 RID: 29609
+		EFFECTS1_MSB,
+		// Token: 0x040073AA RID: 29610
+		EFFECTS2_MSB,
+		// Token: 0x040073AB RID: 29611
+		GPC1_MSB = 16,
+		// Token: 0x040073AC RID: 29612
+		GPC2_MSB,
+		// Token: 0x040073AD RID: 29613
+		GPC3_MSB,
+		// Token: 0x040073AE RID: 29614
+		GPC4_MSB,
+		// Token: 0x040073AF RID: 29615
+		BankSelectLsb = 32,
+		// Token: 0x040073B0 RID: 29616
+		MODULATION_WHEEL_LSB,
+		// Token: 0x040073B1 RID: 29617
+		BREATH_LSB,
+		// Token: 0x040073B2 RID: 29618
+		FOOT_LSB = 36,
+		// Token: 0x040073B3 RID: 29619
+		PORTAMENTO_TIME_LSB,
+		// Token: 0x040073B4 RID: 29620
+		DATA_ENTRY_LSB,
+		// Token: 0x040073B5 RID: 29621
+		VOLUME_LSB,
+		// Token: 0x040073B6 RID: 29622
+		BALANCE_LSB,
+		// Token: 0x040073B7 RID: 29623
+		PAN_LSB = 42,
+		// Token: 0x040073B8 RID: 29624
+		EXPRESSION_LSB,
+		// Token: 0x040073B9 RID: 29625
+		EFFECTS1_LSB,
+		// Token: 0x040073BA RID: 29626
+		EFFECTS2_LSB,
+		// Token: 0x040073BB RID: 29627
+		GPC1_LSB = 48,
+		// Token: 0x040073BC RID: 29628
+		GPC2_LSB,
+		// Token: 0x040073BD RID: 29629
+		GPC3_LSB,
+		// Token: 0x040073BE RID: 29630
+		GPC4_LSB,
+		// Token: 0x040073BF RID: 29631
+		Sustain = 64,
+		// Token: 0x040073C0 RID: 29632
+		Portamento,
+		// Token: 0x040073C1 RID: 29633
+		Sostenuto,
+		// Token: 0x040073C2 RID: 29634
+		SoftPedal,
+		// Token: 0x040073C3 RID: 29635
+		LegatoFootswitch,
+		// Token: 0x040073C4 RID: 29636
+		HOLD2_SWITCH,
+		// Token: 0x040073C5 RID: 29637
+		SOUND_CTRL1,
+		// Token: 0x040073C6 RID: 29638
+		SOUND_CTRL2,
+		// Token: 0x040073C7 RID: 29639
+		SOUND_CTRL3,
+		// Token: 0x040073C8 RID: 29640
+		SOUND_CTRL4,
+		// Token: 0x040073C9 RID: 29641
+		SOUND_CTRL5,
+		// Token: 0x040073CA RID: 29642
+		SOUND_CTRL6,
+		// Token: 0x040073CB RID: 29643
+		SOUND_CTRL7,
+		// Token: 0x040073CC RID: 29644
+		SOUND_CTRL8,
+		// Token: 0x040073CD RID: 29645
+		SOUND_CTRL9,
+		// Token: 0x040073CE RID: 29646
+		SOUND_CTRL10,
+		// Token: 0x040073CF RID: 29647
+		GPC5,
+		// Token: 0x040073D0 RID: 29648
+		GPC6,
+		// Token: 0x040073D1 RID: 29649
+		GPC7,
+		// Token: 0x040073D2 RID: 29650
+		GPC8,
+		// Token: 0x040073D3 RID: 29651
+		PORTAMENTO_CTRL,
+		// Token: 0x040073D4 RID: 29652
+		EFFECTS_DEPTH1 = 91,
+		// Token: 0x040073D5 RID: 29653
+		EFFECTS_DEPTH2,
+		// Token: 0x040073D6 RID: 29654
+		EFFECTS_DEPTH3,
+		// Token: 0x040073D7 RID: 29655
+		EFFECTS_DEPTH4,
+		// Token: 0x040073D8 RID: 29656
+		EFFECTS_DEPTH5,
+		// Token: 0x040073D9 RID: 29657
+		DATA_ENTRY_INCR,
+		// Token: 0x040073DA RID: 29658
+		DATA_ENTRY_DECR,
+		// Token: 0x040073DB RID: 29659
+		NRPN_LSB,
+		// Token: 0x040073DC RID: 29660
+		NRPN_MSB,
+		// Token: 0x040073DD RID: 29661
+		RPN_LSB,
+		// Token: 0x040073DE RID: 29662
+		RPN_MSB,
+		// Token: 0x040073DF RID: 29663
+		AllSoundOff = 120,
+		// Token: 0x040073E0 RID: 29664
+		ResetAllControllers,
+		// Token: 0x040073E1 RID: 29665
+		LOCAL_CONTROL,
+		// Token: 0x040073E2 RID: 29666
+		AllNotesOff,
+		// Token: 0x040073E3 RID: 29667
+		OMNI_OFF,
+		// Token: 0x040073E4 RID: 29668
+		OMNI_ON,
+		// Token: 0x040073E5 RID: 29669
+		POLY_OFF,
+		// Token: 0x040073E6 RID: 29670
+		POLY_ON
+	}
+}

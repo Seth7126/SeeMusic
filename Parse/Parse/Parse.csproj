@@ -1,0 +1,184 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{702A9448-0CDB-4DDC-AE8A-34AA56F60BFD}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Parse</RootNamespace>
+    <AssemblyName>Parse</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Il2CppInterop.Common" />
+    <Reference Include="Il2CppInterop.Runtime" />
+    <Reference Include="Il2Cppmscorlib">
+      <HintPath>..\..\Il2Cppmscorlib.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppSystem">
+      <HintPath>..\..\Il2CppSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppSystem.Core">
+      <HintPath>..\..\Il2CppSystem.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppSystem.Net.Http">
+      <HintPath>..\..\Il2CppSystem.Net.Http.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Analytics\Internal\IParseAnalyticsController.cs" />
+    <Compile Include="Analytics\Internal\IParseAnalyticsPlugins.cs" />
+    <Compile Include="Analytics\Internal\ParseAnalyticsController.cs" />
+    <Compile Include="Analytics\Internal\ParseAnalyticsPlugins.cs" />
+    <Compile Include="AssemblyLister\Lister.cs" />
+    <Compile Include="Common\Internal\FlexibleDictionaryWrapper.cs" />
+    <Compile Include="Common\Internal\FlexibleListWrapper.cs" />
+    <Compile Include="Common\Internal\HttpClient.cs" />
+    <Compile Include="Common\Internal\HttpRequest.cs" />
+    <Compile Include="Common\Internal\IdentityEqualityComparer.cs" />
+    <Compile Include="Common\Internal\IHttpClient.cs" />
+    <Compile Include="Common\Internal\IJsonConvertible.cs" />
+    <Compile Include="Common\Internal\InternalExtensions.cs" />
+    <Compile Include="Common\Internal\IParseModule.cs" />
+    <Compile Include="Common\Internal\IStorageController.cs" />
+    <Compile Include="Common\Internal\IStorageDictionary.cs" />
+    <Compile Include="Common\Internal\Json.cs" />
+    <Compile Include="Common\Internal\LinkerSafeAttribute.cs" />
+    <Compile Include="Common\Internal\LockSet.cs" />
+    <Compile Include="Common\Internal\ParseModuleAttribute.cs" />
+    <Compile Include="Common\Internal\ParseModuleController.cs" />
+    <Compile Include="Common\Internal\PreserveAttribute.cs" />
+    <Compile Include="Common\Internal\PreserveWrapperTypes.cs" />
+    <Compile Include="Common\Internal\ReflectionHelpers.cs" />
+    <Compile Include="Common\Internal\StorageController.cs" />
+    <Compile Include="Common\Internal\SynchronizedEventHandler.cs" />
+    <Compile Include="Common\Internal\TaskQueue.cs" />
+    <Compile Include="Core\Internal\FileState.cs" />
+    <Compile Include="Core\Internal\IInstallationIdController.cs" />
+    <Compile Include="Core\Internal\InstallationIdController.cs" />
+    <Compile Include="Core\Internal\IObjectState.cs" />
+    <Compile Include="Core\Internal\IObjectSubclassingController.cs" />
+    <Compile Include="Core\Internal\IParseAuthenticationProvider.cs" />
+    <Compile Include="Core\Internal\IParseCloudCodeController.cs" />
+    <Compile Include="Core\Internal\IParseCommandRunner.cs" />
+    <Compile Include="Core\Internal\IParseConfigController.cs" />
+    <Compile Include="Core\Internal\IParseCorePlugins.cs" />
+    <Compile Include="Core\Internal\IParseCurrentConfigController.cs" />
+    <Compile Include="Core\Internal\IParseCurrentUserController.cs" />
+    <Compile Include="Core\Internal\IParseFieldOperation.cs" />
+    <Compile Include="Core\Internal\IParseFileController.cs" />
+    <Compile Include="Core\Internal\IParseObjectController.cs" />
+    <Compile Include="Core\Internal\IParseObjectCurrentController.cs" />
+    <Compile Include="Core\Internal\IParseQueryController.cs" />
+    <Compile Include="Core\Internal\IParseSessionController.cs" />
+    <Compile Include="Core\Internal\IParseUserController.cs" />
+    <Compile Include="Core\Internal\MutableObjectState.cs" />
+    <Compile Include="Core\Internal\NoObjectsEncoder.cs" />
+    <Compile Include="Core\Internal\ObjectSubclassInfo.cs" />
+    <Compile Include="Core\Internal\ObjectSubclassingController.cs" />
+    <Compile Include="Core\Internal\ParseAddOperation.cs" />
+    <Compile Include="Core\Internal\ParseAddUniqueOperation.cs" />
+    <Compile Include="Core\Internal\ParseCloudCodeController.cs" />
+    <Compile Include="Core\Internal\ParseCommand.cs" />
+    <Compile Include="Core\Internal\ParseCommandRunner.cs" />
+    <Compile Include="Core\Internal\ParseConfigController.cs" />
+    <Compile Include="Core\Internal\ParseCorePlugins.cs" />
+    <Compile Include="Core\Internal\ParseCurrentConfigController.cs" />
+    <Compile Include="Core\Internal\ParseCurrentUserController.cs" />
+    <Compile Include="Core\Internal\ParseDecoder.cs" />
+    <Compile Include="Core\Internal\ParseDeleteOperation.cs" />
+    <Compile Include="Core\Internal\ParseEncoder.cs" />
+    <Compile Include="Core\Internal\ParseFieldOperations.cs" />
+    <Compile Include="Core\Internal\ParseFileController.cs" />
+    <Compile Include="Core\Internal\ParseIncrementOperation.cs" />
+    <Compile Include="Core\Internal\ParseObjectCoder.cs" />
+    <Compile Include="Core\Internal\ParseObjectController.cs" />
+    <Compile Include="Core\Internal\ParseObjectExtensions.cs" />
+    <Compile Include="Core\Internal\ParseObjectIdComparer.cs" />
+    <Compile Include="Core\Internal\ParseQueryController.cs" />
+    <Compile Include="Core\Internal\ParseRelationOperation.cs" />
+    <Compile Include="Core\Internal\ParseRemoveOperation.cs" />
+    <Compile Include="Core\Internal\ParseSessionController.cs" />
+    <Compile Include="Core\Internal\ParseSetOperation.cs" />
+    <Compile Include="Core\Internal\ParseUserController.cs" />
+    <Compile Include="Core\Internal\PointerOrLocalIdEncoder.cs" />
+    <Compile Include="Il2CppMicrosoft\CodeAnalysis\EmbeddedAttribute.cs" />
+    <Compile Include="Il2CppSystem\Runtime\CompilerServices\IsReadOnlyAttribute.cs" />
+    <Compile Include="Internal\AppInformation.cs" />
+    <Compile Include="Internal\Utilities\StorageManager.cs" />
+    <Compile Include="ParseACL.cs" />
+    <Compile Include="ParseAnalytics.cs" />
+    <Compile Include="ParseClassNameAttribute.cs" />
+    <Compile Include="ParseClient.cs" />
+    <Compile Include="ParseCloud.cs" />
+    <Compile Include="ParseConfig.cs" />
+    <Compile Include="ParseDownloadProgressEventArgs.cs" />
+    <Compile Include="ParseException.cs" />
+    <Compile Include="ParseExtensions.cs" />
+    <Compile Include="ParseFieldNameAttribute.cs" />
+    <Compile Include="ParseFile.cs" />
+    <Compile Include="ParseGeoDistance.cs" />
+    <Compile Include="ParseGeoPoint.cs" />
+    <Compile Include="ParseInstallation.cs" />
+    <Compile Include="ParseObject.cs" />
+    <Compile Include="ParsePush.cs" />
+    <Compile Include="ParsePushNotificationEventArgs.cs" />
+    <Compile Include="ParseQuery.cs" />
+    <Compile Include="ParseQueryExtensions.cs" />
+    <Compile Include="ParseRelation.cs" />
+    <Compile Include="ParseRelationBase.cs" />
+    <Compile Include="ParseRole.cs" />
+    <Compile Include="ParseSession.cs" />
+    <Compile Include="ParseUploadProgressEventArgs.cs" />
+    <Compile Include="ParseUser.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Push\Internal\DeviceInfoController.cs" />
+    <Compile Include="Push\Internal\IDeviceInfoController.cs" />
+    <Compile Include="Push\Internal\IParseCurrentInstallationController.cs" />
+    <Compile Include="Push\Internal\IParseInstallationCoder.cs" />
+    <Compile Include="Push\Internal\IParsePushChannelsController.cs" />
+    <Compile Include="Push\Internal\IParsePushController.cs" />
+    <Compile Include="Push\Internal\IParsePushPlugins.cs" />
+    <Compile Include="Push\Internal\IPushState.cs" />
+    <Compile Include="Push\Internal\MutablePushState.cs" />
+    <Compile Include="Push\Internal\ParseCurrentInstallationController.cs" />
+    <Compile Include="Push\Internal\ParseInstallationCoder.cs" />
+    <Compile Include="Push\Internal\ParsePushChannelsController.cs" />
+    <Compile Include="Push\Internal\ParsePushController.cs" />
+    <Compile Include="Push\Internal\ParsePushEncoder.cs" />
+    <Compile Include="Push\Internal\ParsePushPlugins.cs" />
+    <Compile Include="Utilities\Conversion.cs" />
+    <Compile Include="__f__AnonymousType0.cs" />
+    <Compile Include="__f__AnonymousType1.cs" />
+    <Compile Include="__f__AnonymousType2.cs" />
+    <Compile Include="__f__AnonymousType3.cs" />
+    <Compile Include="__f__AnonymousType4.cs" />
+    <Compile Include="__f__AnonymousType5.cs" />
+    <Compile Include="__f__AnonymousType6.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

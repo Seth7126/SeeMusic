@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B8CA6FC2-6541-4916-AAF0-39D082CBBF37}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Function.Runtime</RootNamespace>
+    <AssemblyName>Function.Runtime</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Il2CppInterop.Common" />
+    <Reference Include="Il2CppInterop.Runtime" />
+    <Reference Include="Il2Cppmscorlib">
+      <HintPath>..\..\Il2Cppmscorlib.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppSystem.Net.Http">
+      <HintPath>..\..\Il2CppSystem.Net.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\..\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>..\..\UnityEngine.AudioModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>..\..\UnityEngine.UnityWebRequestModule.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Function\Function.cs" />
+    <Compile Include="Function\FunctionUnity.cs" />
+    <Compile Include="Function\Graph\Converters\PredictionConverter.cs" />
+    <Compile Include="Function\Graph\DotNetClient.cs" />
+    <Compile Include="Function\Graph\GraphRequest.cs" />
+    <Compile Include="Function\Graph\GraphResponse.cs" />
+    <Compile Include="Function\Graph\IGraphClient.cs" />
+    <Compile Include="Function\Graph\UnityGraphClient.cs" />
+    <Compile Include="Function\Internal\Function.cs" />
+    <Compile Include="Function\Internal\FunctionSettings.cs" />
+    <Compile Include="Function\Internal\PreserveAttribute.cs" />
+    <Compile Include="Function\Services\EnvironmentVariableService.cs" />
+    <Compile Include="Function\Services\PredictionService.cs" />
+    <Compile Include="Function\Services\PredictorService.cs" />
+    <Compile Include="Function\Services\StorageService.cs" />
+    <Compile Include="Function\Services\UserService.cs" />
+    <Compile Include="Function\Types\Acceleration.cs" />
+    <Compile Include="Function\Types\AccessMode.cs" />
+    <Compile Include="Function\Types\CloudPrediction.cs" />
+    <Compile Include="Function\Types\Dtype.cs" />
+    <Compile Include="Function\Types\DtypeExtensions.cs" />
+    <Compile Include="Function\Types\EdgePrediction.cs" />
+    <Compile Include="Function\Types\EnumerationMember.cs" />
+    <Compile Include="Function\Types\EnvironmentVariable.cs" />
+    <Compile Include="Function\Types\Parameter.cs" />
+    <Compile Include="Function\Types\Prediction.cs" />
+    <Compile Include="Function\Types\Predictor.cs" />
+    <Compile Include="Function\Types\PredictorStatus.cs" />
+    <Compile Include="Function\Types\PredictorType.cs" />
+    <Compile Include="Function\Types\Profile.cs" />
+    <Compile Include="Function\Types\Signature.cs" />
+    <Compile Include="Function\Types\Tag.cs" />
+    <Compile Include="Function\Types\UploadType.cs" />
+    <Compile Include="Function\Types\User.cs" />
+    <Compile Include="Function\Types\Value.cs" />
+    <Compile Include="Il2CppMicrosoft\CodeAnalysis\EmbeddedAttribute.cs" />
+    <Compile Include="Il2CppSystem\Runtime\CompilerServices\IsUnmanagedAttribute.cs" />
+    <Compile Include="Il2CppSystem\Runtime\CompilerServices\NullableAttribute.cs" />
+    <Compile Include="Il2CppSystem\Runtime\CompilerServices\NullableContextAttribute.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

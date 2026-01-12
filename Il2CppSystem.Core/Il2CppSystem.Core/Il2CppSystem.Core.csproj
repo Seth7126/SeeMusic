@@ -1,0 +1,397 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{43F1DD6B-D678-48EA-A541-53243131D15D}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Il2CppSystem.Core</RootNamespace>
+    <AssemblyName>Il2CppSystem.Core</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Il2CppInterop.Common" />
+    <Reference Include="Il2CppInterop.Runtime" />
+    <Reference Include="Il2Cppmscorlib">
+      <HintPath>..\..\Il2Cppmscorlib.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppSystem">
+      <HintPath>..\..\Il2CppSystem.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Il2CppMicrosoft\Win32\SafeHandles\SafePipeHandle.cs" />
+    <Compile Include="Il2CppSystem\Action.2.cs" />
+    <Compile Include="Il2CppSystem\Action.3.cs" />
+    <Compile Include="Il2CppSystem\Action.4.cs" />
+    <Compile Include="Il2CppSystem\Action.5.cs" />
+    <Compile Include="Il2CppSystem\Action.6.cs" />
+    <Compile Include="Il2CppSystem\Action.7.cs" />
+    <Compile Include="Il2CppSystem\Action.8.cs" />
+    <Compile Include="Il2CppSystem\Action.cs" />
+    <Compile Include="Il2CppSystem\Collections\Generic\ArrayBuilder.cs" />
+    <Compile Include="Il2CppSystem\Collections\Generic\HashSet.cs" />
+    <Compile Include="Il2CppSystem\Collections\Generic\ICollectionDebugView.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\BinaryOperationBinder.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\BindingRestrictions.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\CallInfo.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\ConvertBinder.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\CreateInstanceBinder.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\DeleteIndexBinder.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\DeleteMemberBinder.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\DynamicMetaObject.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\DynamicMetaObjectBinder.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\ExpandoClass.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\ExpandoObject.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\GetIndexBinder.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\GetMemberBinder.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\IDynamicMetaObjectProvider.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\InvokeBinder.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\InvokeMemberBinder.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\SetIndexBinder.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\SetMemberBinder.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\UnaryOperationBinder.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\Utils\CacheDict.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\Utils\CollectionExtensions.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\Utils\ContractUtils.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\Utils\EmptyReadOnlyCollection.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\Utils\ExpressionUtils.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\Utils\ExpressionVisitorUtils.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\Utils\ListArgumentProvider.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\Utils\ListParameterProvider.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\Utils\ListProvider.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\Utils\TypeExtensions.cs" />
+    <Compile Include="Il2CppSystem\Dynamic\Utils\TypeUtils.cs" />
+    <Compile Include="Il2CppSystem\Func.2.cs" />
+    <Compile Include="Il2CppSystem\Func.3.cs" />
+    <Compile Include="Il2CppSystem\Func.4.cs" />
+    <Compile Include="Il2CppSystem\Func.5.cs" />
+    <Compile Include="Il2CppSystem\Func.6.cs" />
+    <Compile Include="Il2CppSystem\Func.7.cs" />
+    <Compile Include="Il2CppSystem\Func.8.cs" />
+    <Compile Include="Il2CppSystem\Func.cs" />
+    <Compile Include="Il2CppSystem\IO\Error.cs" />
+    <Compile Include="Il2CppSystem\IO\HandleInheritability.cs" />
+    <Compile Include="Il2CppSystem\IO\Pipes\ConnectionCompletionSource.cs" />
+    <Compile Include="Il2CppSystem\IO\Pipes\NamedPipeClientStream.cs" />
+    <Compile Include="Il2CppSystem\IO\Pipes\NamedPipeServerStream.cs" />
+    <Compile Include="Il2CppSystem\IO\Pipes\PipeAccessRights.cs" />
+    <Compile Include="Il2CppSystem\IO\Pipes\PipeAccessRule.cs" />
+    <Compile Include="Il2CppSystem\IO\Pipes\PipeCompletionSource.cs" />
+    <Compile Include="Il2CppSystem\IO\Pipes\PipeDirection.cs" />
+    <Compile Include="Il2CppSystem\IO\Pipes\PipeOptions.cs" />
+    <Compile Include="Il2CppSystem\IO\Pipes\PipeSecurity.cs" />
+    <Compile Include="Il2CppSystem\IO\Pipes\PipeState.cs" />
+    <Compile Include="Il2CppSystem\IO\Pipes\PipeStream.cs" />
+    <Compile Include="Il2CppSystem\IO\Pipes\PipeStreamImpersonationWorker.cs" />
+    <Compile Include="Il2CppSystem\IO\Pipes\PipeTransmissionMode.cs" />
+    <Compile Include="Il2CppSystem\IO\Pipes\ReadWriteCompletionSource.cs" />
+    <Compile Include="Il2CppSystem\IO\Pipes\VoidResult.cs" />
+    <Compile Include="Il2CppSystem\Linq\Buffer.cs" />
+    <Compile Include="Il2CppSystem\Linq\EmptyEnumerable.cs" />
+    <Compile Include="Il2CppSystem\Linq\Enumerable.cs" />
+    <Compile Include="Il2CppSystem\Linq\EnumerableSorter.2.cs" />
+    <Compile Include="Il2CppSystem\Linq\EnumerableSorter.cs" />
+    <Compile Include="Il2CppSystem\Linq\Error.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\AnalyzeTypeIsResult.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\ArrayBuilderExtensions.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\AssignBinaryExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\BinaryExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Block2.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Block3.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Block4.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Block5.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\BlockExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\BlockExpressionList.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\BlockN.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\ByRefParameterExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\CachedReflectionInfo.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\CatchBlock.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\CoalesceConversionBinaryExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Compiler\DelegateHelpers.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\ConditionalExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\ConstantCheck.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\ConstantExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\DebugInfoExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\DefaultExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\DynamicExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\DynamicExpression1.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\DynamicExpression2.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\DynamicExpression3.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\DynamicExpression4.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\DynamicExpressionN.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\DynamicExpressionVisitor.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\ElementInit.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Error.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Expression.2.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Expression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Expression0.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Expression1.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Expression2.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Expression3.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\ExpressionCreator.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\ExpressionExtension.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\ExpressionN.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\ExpressionStringBuilder.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\ExpressionType.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\ExpressionVisitor.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\FieldExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\FullConditionalExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\FullConditionalExpressionWithType.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\FullExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\GotoExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\GotoExpressionKind.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\IArgumentProvider.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\IndexExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\InstanceMethodCallExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\InstanceMethodCallExpression0.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\InstanceMethodCallExpression1.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\InstanceMethodCallExpression2.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\InstanceMethodCallExpression3.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\InstanceMethodCallExpressionN.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\AddInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\AddOvfInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\AndInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\ArrayByRefUpdater.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\ArrayLengthInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\AssignLocalBoxedInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\AssignLocalInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\AssignLocalToClosureInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\BranchFalseInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\BranchInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\BranchLabel.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\BranchTrueInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\ByRefMethodInfoCallInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\ByRefNewInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\ByRefUpdater.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\CallInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\CastInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\CastReferenceToEnumInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\CastToEnumInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\CoalescingBranchInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\ConvertHelper.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\CreateDelegateInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\DebugInfo.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\DecrementInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\DefaultValueInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\DelegateHelpers.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\DivInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\DupInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\EnterExceptionFilterInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\EnterExceptionHandlerInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\EnterFaultInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\EnterFinallyInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\EnterTryCatchFinallyInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\EnterTryFaultInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\EqualInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\ExceptionFilter.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\ExceptionHandler.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\ExceptionHelpers.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\ExclusiveOrInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\FieldByRefUpdater.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\FieldInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\GetArrayItemInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\GotoInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\GreaterThanInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\GreaterThanOrEqualInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\HybridReferenceDictionary.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\IBoxableInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\IncrementInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\IndexedBranchInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\IndexMethodByRefUpdater.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\InitializeLocalInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\Instruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\InstructionArray.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\InstructionList.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\InterpretedFrame.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\InterpretedFrameInfo.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\Interpreter.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\IntSwitchInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LabelInfo.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LabelScopeInfo.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LabelScopeKind.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LeaveExceptionFilterInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LeaveExceptionHandlerInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LeaveFaultInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LeaveFinallyInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LeftShiftInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LessThanInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LessThanOrEqualInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LightCompiler.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LightDelegateCreator.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LightLambda.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LoadCachedObjectInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LoadFieldInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LoadLocalBoxedInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LoadLocalFromClosureBoxedInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LoadLocalFromClosureInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LoadLocalInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LoadObjectInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LoadStaticFieldInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LocalAccessInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LocalDefinition.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LocalVariable.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\LocalVariables.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\MethodInfoCallInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\ModuloInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\MulInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\MulOvfInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\NegateCheckedInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\NegateInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\NewArrayBoundsInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\NewArrayInitInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\NewArrayInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\NewInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\NotEqualInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\NotInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\NullableMethodCallInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\NullCheckInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\NumericConvertInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\OffsetInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\OrInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\ParameterByRefUpdater.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\PopInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\PropertyByRefUpdater.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\QuoteInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\RethrowException.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\RightShiftInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\RuntimeLabel.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\RuntimeVariables.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\RuntimeVariablesInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\ScriptingRuntimeHelpers.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\SetArrayItemInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\StoreFieldInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\StoreLocalBoxedInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\StoreLocalInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\StoreStaticFieldInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\StringSwitchInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\SubInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\SubOvfInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\ThrowInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\TryCatchFinallyHandler.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\TryFaultHandler.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\TypeAsInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\TypeEqualsInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\TypeIsInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Interpreter\ValueTypeCopyInstruction.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\InvocationExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\InvocationExpression0.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\InvocationExpression1.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\InvocationExpression2.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\InvocationExpression3.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\InvocationExpression4.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\InvocationExpression5.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\InvocationExpressionN.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\IParameterProvider.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\LabelExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\LabelTarget.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\LambdaExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\ListInitExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\LogicalBinaryExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\LoopExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\MemberAssignment.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\MemberBinding.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\MemberBindingType.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\MemberExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\MemberInitExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\MemberListBinding.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\MemberMemberBinding.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\MethodBinaryExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\MethodCallExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\MethodCallExpression0.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\MethodCallExpression1.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\MethodCallExpression2.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\MethodCallExpression3.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\MethodCallExpression4.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\MethodCallExpression5.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\MethodCallExpressionN.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\NewArrayBoundsExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\NewArrayExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\NewArrayInitExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\NewExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\OpAssignMethodConversionBinaryExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\ParameterExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\PrimitiveParameterExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\PropertyExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\RuntimeVariablesExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Scope1.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\ScopeExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\ScopeN.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\ScopeWithType.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\SimpleBinaryExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\StackGuard.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Strings.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\SwitchCase.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\SwitchExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\SymbolDocumentInfo.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\TryExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\TypeBinaryExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\TypedConstantExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\TypedDynamicExpression1.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\TypedDynamicExpression2.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\TypedDynamicExpression3.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\TypedDynamicExpression4.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\TypedDynamicExpressionN.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\TypedParameterExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\UnaryExpression.cs" />
+    <Compile Include="Il2CppSystem\Linq\Expressions\Utils.cs" />
+    <Compile Include="Il2CppSystem\Linq\GroupedEnumerable.cs" />
+    <Compile Include="Il2CppSystem\Linq\IdentityFunction.cs" />
+    <Compile Include="Il2CppSystem\Linq\IGrouping.cs" />
+    <Compile Include="Il2CppSystem\Linq\IOrderedEnumerable.cs" />
+    <Compile Include="Il2CppSystem\Linq\IQueryable.cs" />
+    <Compile Include="Il2CppSystem\Linq\Lookup.cs" />
+    <Compile Include="Il2CppSystem\Linq\OrderedEnumerable.2.cs" />
+    <Compile Include="Il2CppSystem\Linq\OrderedEnumerable.cs" />
+    <Compile Include="Il2CppSystem\Linq\Set.cs" />
+    <Compile Include="Il2CppSystem\Runtime\CompilerServices\CallSite.2.cs" />
+    <Compile Include="Il2CppSystem\Runtime\CompilerServices\CallSite.cs" />
+    <Compile Include="Il2CppSystem\Runtime\CompilerServices\CallSiteBinder.cs" />
+    <Compile Include="Il2CppSystem\Runtime\CompilerServices\CallSiteOps.cs" />
+    <Compile Include="Il2CppSystem\Runtime\CompilerServices\DynamicAttribute.cs" />
+    <Compile Include="Il2CppSystem\Runtime\CompilerServices\IRuntimeVariables.cs" />
+    <Compile Include="Il2CppSystem\Runtime\CompilerServices\IStrongBox.cs" />
+    <Compile Include="Il2CppSystem\Runtime\CompilerServices\ReadOnlyCollectionBuilder.cs" />
+    <Compile Include="Il2CppSystem\Runtime\CompilerServices\RuleCache.cs" />
+    <Compile Include="Il2CppSystem\Runtime\CompilerServices\RuntimeOps.cs" />
+    <Compile Include="Il2CppSystem\Runtime\CompilerServices\StrongBox.cs" />
+    <Compile Include="Il2CppSystem\Runtime\CompilerServices\TrueReadOnlyCollection.cs" />
+    <Compile Include="Il2CppSystem\Security\Cryptography\AesCryptoServiceProvider.cs" />
+    <Compile Include="Il2CppSystem\Security\Cryptography\AesManaged.cs" />
+    <Compile Include="Il2CppSystem\Security\Cryptography\AesTransform.cs" />
+    <Compile Include="Il2CppSystem\Security\Cryptography\X509Certificates\RSACertificateExtensions.cs" />
+    <Compile Include="Il2CppSystem\Threading\LockRecursionPolicy.cs" />
+    <Compile Include="Il2CppSystem\Threading\ReaderWriterCount.cs" />
+    <Compile Include="Il2CppSystem\Threading\ReaderWriterLockSlim.cs" />
+    <Compile Include="Il2CppSystem\Threading\Tasks\TaskExtensions.cs" />
+    <Compile Include="Interop.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SR.cs" />
+    <Compile Include="_PrivateImplementationDetails_.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

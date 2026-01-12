@@ -1,0 +1,695 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{071E1E7F-E07B-43E2-8412-324ECE7A041C}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Assembly-CSharp</RootNamespace>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ACTk.Runtime">
+      <HintPath>..\..\ACTk.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-CSharp-firstpass">
+      <HintPath>..\..\Assembly-CSharp-firstpass.dll</HintPath>
+    </Reference>
+    <Reference Include="AVProVideo.Runtime">
+      <HintPath>..\..\AVProVideo.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="ForieroEngine">
+      <HintPath>..\..\ForieroEngine.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppInterop.Common" />
+    <Reference Include="Il2CppInterop.Runtime" />
+    <Reference Include="Il2Cppmscorlib">
+      <HintPath>..\..\Il2Cppmscorlib.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppSystem">
+      <HintPath>..\..\Il2CppSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppSystem.Core">
+      <HintPath>..\..\Il2CppSystem.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppSystem.Numerics">
+      <HintPath>..\..\Il2CppSystem.Numerics.dll</HintPath>
+    </Reference>
+    <Reference Include="ImaginationOverflow.UniversalFileAssociation.Core">
+      <HintPath>..\..\ImaginationOverflow.UniversalFileAssociation.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="MakeIt.Random">
+      <HintPath>..\..\MakeIt.Random.dll</HintPath>
+    </Reference>
+    <Reference Include="MIDIUnified">
+      <HintPath>..\..\MIDIUnified.dll</HintPath>
+    </Reference>
+    <Reference Include="Parse">
+      <HintPath>..\..\Parse.dll</HintPath>
+    </Reference>
+    <Reference Include="RenderHeads.AVProMovieCapture.Runtime">
+      <HintPath>..\..\RenderHeads.AVProMovieCapture.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Runtime">
+      <HintPath>..\..\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Runtime">
+      <HintPath>..\..\Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>..\..\Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.VisualEffectGraph.Runtime">
+      <HintPath>..\..\Unity.VisualEffectGraph.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AndroidJNIModule">
+      <HintPath>..\..\UnityEngine.AndroidJNIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>..\..\UnityEngine.AnimationModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>..\..\UnityEngine.AudioModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>..\..\UnityEngine.IMGUIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>..\..\UnityEngine.ParticleSystemModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>..\..\UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.Purchasing">
+      <HintPath>..\..\UnityEngine.Purchasing.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.Purchasing.Stores">
+      <HintPath>..\..\UnityEngine.Purchasing.Stores.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>..\..\UnityEngine.TextRenderingModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>..\..\UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>..\..\UnityEngine.UIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>..\..\UnityEngine.UnityWebRequestModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestWWWModule">
+      <HintPath>..\..\UnityEngine.UnityWebRequestWWWModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.VFXModule">
+      <HintPath>..\..\UnityEngine.VFXModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.VideoModule">
+      <HintPath>..\..\UnityEngine.VideoModule.dll</HintPath>
+    </Reference>
+    <Reference Include="VideoKit.Runtime">
+      <HintPath>..\..\VideoKit.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="WaterCausticsModules.TexGen">
+      <HintPath>..\..\WaterCausticsModules.TexGen.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Account.cs" />
+    <Compile Include="AClockworkBerry\ScreenLogger.cs" />
+    <Compile Include="AdvancedColorPicker\ColorComponent.cs" />
+    <Compile Include="AdvancedColorPicker\ColorEyedropper.cs" />
+    <Compile Include="AdvancedColorPicker\ColorEyedropperPreview.cs" />
+    <Compile Include="AdvancedColorPicker\ColorHexField.cs" />
+    <Compile Include="AdvancedColorPicker\ColorInput.cs" />
+    <Compile Include="AdvancedColorPicker\ColorLabel.cs" />
+    <Compile Include="AdvancedColorPicker\ColorPicker.cs" />
+    <Compile Include="AdvancedColorPicker\ColorSlider.cs" />
+    <Compile Include="AdvancedColorPicker\ColorTypeComponent.cs" />
+    <Compile Include="AdvancedColorPicker\GradientBackground.cs" />
+    <Compile Include="AdvancedColorPicker\GradientBackground2D.cs" />
+    <Compile Include="AdvancedColorPicker\GradientBox.cs" />
+    <Compile Include="AdvancedColorPicker\GradientBoxSwitcher.cs" />
+    <Compile Include="AdvancedColorPicker\GradientCircle.cs" />
+    <Compile Include="AdvancedColorPicker\GraphicalColorComponent.cs" />
+    <Compile Include="AdvancedColorPicker\GraphicalColorTypeComponent.cs" />
+    <Compile Include="AdvancedColorPicker\HSLColor.cs" />
+    <Compile Include="AdvancedColorPicker\HSVColor.cs" />
+    <Compile Include="AdvancedColorPicker\PopupWindow.cs" />
+    <Compile Include="AdvancedColorPicker\PreviewGraphic.cs" />
+    <Compile Include="AdvancedColorPicker\PreviewRenderer.cs" />
+    <Compile Include="AdvancedColorPicker\RGBColor.cs" />
+    <Compile Include="AdvancedColorPicker\Slider2D.cs" />
+    <Compile Include="AdvancedColorPicker\SliderCircle2D.cs" />
+    <Compile Include="AdvancedColorPicker\WindowDragger.cs" />
+    <Compile Include="AdvancedColorPicker\WindowOrderer.cs" />
+    <Compile Include="AndroidJavaProxyPublicObAKAnNKUnique.cs" />
+    <Compile Include="AppLauncherPlugin\AppLauncherEvent.cs" />
+    <Compile Include="AppRaterModel.cs" />
+    <Compile Include="AppraterScript.cs" />
+    <Compile Include="AttributePublicSealedVoBBStUnique.cs" />
+    <Compile Include="AttributePublicSealedVoIEStFIVoStIEStUnique.cs" />
+    <Compile Include="AttributePublicSealedVoLAStUnique.cs" />
+    <Compile Include="AudioSettingsClass.cs" />
+    <Compile Include="BackButtonDesktop.cs" />
+    <Compile Include="Background.cs" />
+    <Compile Include="BackgroundSettings.cs" />
+    <Compile Include="BarAnimation.cs" />
+    <Compile Include="BarLine.cs" />
+    <Compile Include="BasicAudio.cs" />
+    <Compile Include="CameraSettings.cs" />
+    <Compile Include="CjLib\DrawArc.cs" />
+    <Compile Include="CjLib\DrawArrow.cs" />
+    <Compile Include="CjLib\DrawBase.cs" />
+    <Compile Include="CjLib\DrawBox.cs" />
+    <Compile Include="CjLib\DrawCircle.cs" />
+    <Compile Include="CjLib\DrawLine.cs" />
+    <Compile Include="CjLib\DrawSphere.cs" />
+    <Compile Include="CjLib\LatexFormula.cs" />
+    <Compile Include="ColorPickerDemo2.cs" />
+    <Compile Include="ColorPickerExampleScript.cs" />
+    <Compile Include="ColorPickerG.cs" />
+    <Compile Include="CreateVideo.cs" />
+    <Compile Include="CubeMovement.cs" />
+    <Compile Include="CustomIRVExample.cs" />
+    <Compile Include="CustomMultipleColorBinder.cs" />
+    <Compile Include="CustomMultiplePositionBinder.cs" />
+    <Compile Include="DefaultColorPickerDemo.cs" />
+    <Compile Include="DragWindowCntrl.cs" />
+    <Compile Include="DynamicColorPicker.cs" />
+    <Compile Include="DynamicSegmentedControl.cs" />
+    <Compile Include="DynamicSettingsPanelClass.cs" />
+    <Compile Include="DynamicUIGroupPanel.cs" />
+    <Compile Include="EditorButtons.cs" />
+    <Compile Include="EncodingPublicObPAUnique.cs" />
+    <Compile Include="EnhancedUI\EnhancedScroller\EnhancedScroller.cs" />
+    <Compile Include="EnhancedUI\EnhancedScroller\EnhancedScrollerCellView.cs" />
+    <Compile Include="EnhancedUI\EnhancedScroller\Tween.cs" />
+    <Compile Include="EnumPublicSealedvaAbOvWa5vAbUnique.cs" />
+    <Compile Include="EnumPublicSealedvaAlRGHSRG11HSRGHSHSUnique.cs" />
+    <Compile Include="EnumPublicSealedvaAuMaDi4vUnique.cs" />
+    <Compile Include="EnumPublicSealedvaBaMoBrFoMaPaExSuBaUnique.cs" />
+    <Compile Include="EnumPublicSealedvaDESOACAIDABLWIKE9vUnique.cs" />
+    <Compile Include="EnumPublicSealedvaIdCrShSu5vUnique.cs" />
+    <Compile Include="EnumPublicSealedvaINCO3vUnique.cs" />
+    <Compile Include="EnumPublicSealedvaInSuWaEr5vUnique.cs" />
+    <Compile Include="EnumPublicSealedvaInUpFiLaSlReEdEnEdUnique.cs" />
+    <Compile Include="EnumPublicSealedvaLiFu3vUnique.cs" />
+    <Compile Include="EnumPublicSealedvaNoKeNoCoPaChPiSyEoUnique.cs" />
+    <Compile Include="EnumPublicSealedvaNoLaPo5vLaUnique.cs" />
+    <Compile Include="EnumPublicSealedvaNoPePlPr5vUnique.cs" />
+    <Compile Include="EnumPublicSealedvaNoSe4vSeUnique.cs" />
+    <Compile Include="EnumPublicSealedvaPRPAGR4vUnique.cs" />
+    <Compile Include="EnumPublicSealedvaRaPn3vUnique.cs" />
+    <Compile Include="EnumPublicSealedvaRGHSRG10HSRGHSHSHSUnique.cs" />
+    <Compile Include="EnumPublicSealedvaTrTeCoSeLyTrMaCuPrUnique.cs" />
+    <Compile Include="EventArgsPublicInObLPInPOObPGInInUnique.cs" />
+    <Compile Include="Example.cs" />
+    <Compile Include="FfmpegUnity\FfmpegBytesCaptureCommand.cs" />
+    <Compile Include="FfmpegUnity\FfmpegBytesCommand.cs" />
+    <Compile Include="FfmpegUnity\FfmpegBytesPlayerCommand.cs" />
+    <Compile Include="FfmpegUnity\FfmpegCaptureAudio.cs" />
+    <Compile Include="FfmpegUnity\FfmpegCaptureAudioListener.cs" />
+    <Compile Include="FfmpegUnity\FfmpegCaptureCommand.cs" />
+    <Compile Include="FfmpegUnity\FfmpegCommand.cs" />
+    <Compile Include="FfmpegUnity\FfmpegGetTexturePerFrameCommand.cs" />
+    <Compile Include="FfmpegUnity\FfmpegPlayerAudio.cs" />
+    <Compile Include="FfmpegUnity\FfmpegPlayerCommand.cs" />
+    <Compile Include="FfmpegUnity\FfmpegPlayerUI.cs" />
+    <Compile Include="FfmpegUnity\FfmpegPlayerVideoTexture.cs" />
+    <Compile Include="FfmpegUnity\FfmpegWriteFromTexturesCommand.cs" />
+    <Compile Include="FfmpegUnity\Sample\BackButton.cs" />
+    <Compile Include="FfmpegUnity\Sample\BatchTexture.cs" />
+    <Compile Include="FfmpegUnity\Sample\BytesInputTest.cs" />
+    <Compile Include="FfmpegUnity\Sample\BytesOutputTest.cs" />
+    <Compile Include="FfmpegUnity\Sample\BytesSender.cs" />
+    <Compile Include="FfmpegUnity\Sample\ChangeColorWithSound.cs" />
+    <Compile Include="FfmpegUnity\Sample\CheckFinished.cs" />
+    <Compile Include="FfmpegUnity\Sample\Listup.cs" />
+    <Compile Include="FfmpegUnity\Sample\SetVideoTexture.cs" />
+    <Compile Include="FfmpegUnity\Sample\ShowProgress.cs" />
+    <Compile Include="FfmpegUnity\Sample\SwingRotate.cs" />
+    <Compile Include="FramerateMonitor.cs" />
+    <Compile Include="GenerateGemsScript.cs" />
+    <Compile Include="GlowSettings.cs" />
+    <Compile Include="GradientPicker.cs" />
+    <Compile Include="GradientPickerExample.cs" />
+    <Compile Include="HelpClass.cs" />
+    <Compile Include="HideButton.cs" />
+    <Compile Include="InterfacePrivateAbstractJDArUnique.cs" />
+    <Compile Include="InterfacePublicAbstractBGVoNJObFKTHBStLCCGUnique.cs" />
+    <Compile Include="InterfacePublicAbstractCDBoKKStAKObJICDBoByUnique.cs" />
+    <Compile Include="InterfacePublicAbstractGeInIPEnSiGeANIPEnCAUnique.cs" />
+    <Compile Include="InterfacePublicAbstractIAObJEGFObTyHOBoCGNPUnique.cs" />
+    <Compile Include="InterfacePublicAbstractStIIgeadStVoJEShreObUnique.cs" />
+    <Compile Include="InternetReachabilityVerifier.cs" />
+    <Compile Include="IRVExample.cs" />
+    <Compile Include="KeyboardAnimation.cs" />
+    <Compile Include="KeyboardMouseClick.cs" />
+    <Compile Include="KeyboardSettings.cs" />
+    <Compile Include="LightGlow.cs" />
+    <Compile Include="LightingButtonControl.cs" />
+    <Compile Include="LightRay.cs" />
+    <Compile Include="LightSettings.cs" />
+    <Compile Include="List1ObjectPublicUnique.cs" />
+    <Compile Include="LiveCamera.cs" />
+    <Compile Include="LoadimationAnimation.cs" />
+    <Compile Include="LoadimationPreviewer.cs" />
+    <Compile Include="MEC\Routine.cs" />
+    <Compile Include="Menu.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\AnimatedIconHandler.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\CustomDropdown.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\CustomInputField.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\DemoManager.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\DemoScrollForMore.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\DemoScrollManager.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\DemoTopButton.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\DemoTopListShadow.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\DropdownMultiSelect.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\HorizontalSelector.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\LaunchURL.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\LayoutGroupPositionFix.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\ModalWindowManager.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\ModalWindowTabs.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\NotificationManager.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\PBFilled.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\ProgressBar.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\RadialSlider.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\RangeMaxSlider.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\RangeMinSlider.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\RangeSlider.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\SliderManager.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\SwitchManager.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\ToggleAnim.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\TooltipContent.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\TooltipManager.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\UIElementInFront.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\UIManager.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\UIManagerAnimatedIcon.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\UIManagerButton.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\UIManagerDropdown.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\UIManagerHSelector.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\UIManagerInputField.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\UIManagerModalWindow.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\UIManagerNotification.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\UIManagerProgressBar.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\UIManagerProgressBarLoop.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\UIManagerScrollbar.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\UIManagerSlider.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\UIManagerSwitch.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\UIManagerToggle.cs" />
+    <Compile Include="Michsky\UI\ModernUIPack\UIManagerTooltip.cs" />
+    <Compile Include="MIDIControl.cs" />
+    <Compile Include="MidiPlayerTK\BuilderInfo.cs" />
+    <Compile Include="MidiPlayerTK\ByteEncoding.cs" />
+    <Compile Include="MidiPlayerTK\CustomStyle.cs" />
+    <Compile Include="MidiPlayerTK\DicAudioClip.cs" />
+    <Compile Include="MidiPlayerTK\DicAudioWave.cs" />
+    <Compile Include="MidiPlayerTK\EnumSampleType.cs" />
+    <Compile Include="MidiPlayerTK\EventEndMidiClass.cs" />
+    <Compile Include="MidiPlayerTK\EventEndMidiEnum.cs" />
+    <Compile Include="MidiPlayerTK\EventMidiClass.cs" />
+    <Compile Include="MidiPlayerTK\EventNotesMidiClass.cs" />
+    <Compile Include="MidiPlayerTK\EventStartMidiClass.cs" />
+    <Compile Include="MidiPlayerTK\EventSynthClass.cs" />
+    <Compile Include="MidiPlayerTK\File_Chunk_ID.cs" />
+    <Compile Include="MidiPlayerTK\fluid_channel.cs" />
+    <Compile Include="MidiPlayerTK\fluid_chorus.cs" />
+    <Compile Include="MidiPlayerTK\fluid_conv.cs" />
+    <Compile Include="MidiPlayerTK\fluid_dsp_float.cs" />
+    <Compile Include="MidiPlayerTK\fluid_env_data.cs" />
+    <Compile Include="MidiPlayerTK\fluid_gen_flags.cs" />
+    <Compile Include="MidiPlayerTK\fluid_gen_info.cs" />
+    <Compile Include="MidiPlayerTK\fluid_gen_type.cs" />
+    <Compile Include="MidiPlayerTK\fluid_iir_filter.cs" />
+    <Compile Include="MidiPlayerTK\fluid_iir_filter_flags.cs" />
+    <Compile Include="MidiPlayerTK\fluid_iir_filter_type.cs" />
+    <Compile Include="MidiPlayerTK\fluid_interp.cs" />
+    <Compile Include="MidiPlayerTK\fluid_loop.cs" />
+    <Compile Include="MidiPlayerTK\fluid_mod_flags.cs" />
+    <Compile Include="MidiPlayerTK\fluid_mod_src.cs" />
+    <Compile Include="MidiPlayerTK\fluid_revmodel.cs" />
+    <Compile Include="MidiPlayerTK\fluid_revmodelV1.cs" />
+    <Compile Include="MidiPlayerTK\fluid_synth_status.cs" />
+    <Compile Include="MidiPlayerTK\fluid_tuning.cs" />
+    <Compile Include="MidiPlayerTK\fluid_voice.cs" />
+    <Compile Include="MidiPlayerTK\fluid_voice_addorover_mod.cs" />
+    <Compile Include="MidiPlayerTK\fluid_voice_envelope_index.cs" />
+    <Compile Include="MidiPlayerTK\fluid_voice_status.cs" />
+    <Compile Include="MidiPlayerTK\GenModifier.cs" />
+    <Compile Include="MidiPlayerTK\HelperNoteLabel.cs" />
+    <Compile Include="MidiPlayerTK\HelperNoteRatio.cs" />
+    <Compile Include="MidiPlayerTK\HiGen.cs" />
+    <Compile Include="MidiPlayerTK\HiGenAmount.cs" />
+    <Compile Include="MidiPlayerTK\HiInstrument.cs" />
+    <Compile Include="MidiPlayerTK\HiMod.cs" />
+    <Compile Include="MidiPlayerTK\HiPreset.cs" />
+    <Compile Include="MidiPlayerTK\HiSample.cs" />
+    <Compile Include="MidiPlayerTK\HiZone.cs" />
+    <Compile Include="MidiPlayerTK\ImBank.cs" />
+    <Compile Include="MidiPlayerTK\ImSoundFont.cs" />
+    <Compile Include="MidiPlayerTK\LoadingStatusMidiEnum.cs" />
+    <Compile Include="MidiPlayerTK\MaestroException.cs" />
+    <Compile Include="MidiPlayerTK\MidiExternalPlayer.cs" />
+    <Compile Include="MidiPlayerTK\MidiFileEditorPlayer.cs" />
+    <Compile Include="MidiPlayerTK\MidiFileLoader.cs" />
+    <Compile Include="MidiPlayerTK\MidiFilePlayer.cs" />
+    <Compile Include="MidiPlayerTK\MidiFileWriter2.cs" />
+    <Compile Include="MidiPlayerTK\MidiInReader.cs" />
+    <Compile Include="MidiPlayerTK\MidiKeyboard.cs" />
+    <Compile Include="MidiPlayerTK\MidiListPlayer.cs" />
+    <Compile Include="MidiPlayerTK\MidiLoad.cs" />
+    <Compile Include="MidiPlayerTK\MidiPlayerGlobal.cs" />
+    <Compile Include="MidiPlayerTK\MidiScan.cs" />
+    <Compile Include="MidiPlayerTK\MidiSet.cs" />
+    <Compile Include="MidiPlayerTK\MidiSpatializer.cs" />
+    <Compile Include="MidiPlayerTK\MidiStreamPlayer.cs" />
+    <Compile Include="MidiPlayerTK\MidiSynth.cs" />
+    <Compile Include="MidiPlayerTK\midi_rpn_event.cs" />
+    <Compile Include="MidiPlayerTK\modulator.cs" />
+    <Compile Include="MidiPlayerTK\MovingAverage.cs" />
+    <Compile Include="MidiPlayerTK\MPTKChordBuilder.cs" />
+    <Compile Include="MidiPlayerTK\MPTKChordLib.cs" />
+    <Compile Include="MidiPlayerTK\MPTKChordName.cs" />
+    <Compile Include="MidiPlayerTK\MPTKCommand.cs" />
+    <Compile Include="MidiPlayerTK\MPTKController.cs" />
+    <Compile Include="MidiPlayerTK\MPTKEvent.cs" />
+    <Compile Include="MidiPlayerTK\MPTKFootPrint.cs" />
+    <Compile Include="MidiPlayerTK\MPTKListItem.cs" />
+    <Compile Include="MidiPlayerTK\MPTKMeta.cs" />
+    <Compile Include="MidiPlayerTK\MPTKModeGeneratorChange.cs" />
+    <Compile Include="MidiPlayerTK\MPTKRangeLib.cs" />
+    <Compile Include="MidiPlayerTK\MPTKRangeName.cs" />
+    <Compile Include="MidiPlayerTK\MPTKStat.cs" />
+    <Compile Include="MidiPlayerTK\MPTKTempo.cs" />
+    <Compile Include="MidiPlayerTK\mptk_channel.cs" />
+    <Compile Include="MidiPlayerTK\PopupListItem.cs" />
+    <Compile Include="MidiPlayerTK\SFChunk.cs" />
+    <Compile Include="MidiPlayerTK\SFData.cs" />
+    <Compile Include="MidiPlayerTK\SFFile.cs" />
+    <Compile Include="MidiPlayerTK\SFInfo.cs" />
+    <Compile Include="MidiPlayerTK\SFLoad.cs" />
+    <Compile Include="MidiPlayerTK\SFSave.cs" />
+    <Compile Include="MidiPlayerTK\SFVersion.cs" />
+    <Compile Include="MidiPlayerTK\sinus_modulator.cs" />
+    <Compile Include="MidiPlayerTK\SoundFontInfo.cs" />
+    <Compile Include="MidiPlayerTK\ToolsUnityEvent.cs" />
+    <Compile Include="MidiPlayerTK\triang_modulator.cs" />
+    <Compile Include="MidiPlayerTK\VoiceAudioSource.cs" />
+    <Compile Include="MidiSequencer.cs" />
+    <Compile Include="MIDISettingsClass.cs" />
+    <Compile Include="MIDITrackSync.cs" />
+    <Compile Include="MinimizeBar.cs" />
+    <Compile Include="MinimizeButton.cs" />
+    <Compile Include="ModalWindowAlert.cs" />
+    <Compile Include="ModalWindowCheckboxAlert.cs" />
+    <Compile Include="ModalWindowRecordSettings.cs" />
+    <Compile Include="ModalWindowScrollSelection.cs" />
+    <Compile Include="ModalWindowTutorial.cs" />
+    <Compile Include="MonoBehaviourPublicInHOBoreQu1SidaouSiUnique.cs" />
+    <Compile Include="MonoBehaviourPublicSiPFavSiTediUnique.cs" />
+    <Compile Include="MulticastDelegatePublicSealedVoEnBoFIVoObCBInIPIn0.cs" />
+    <Compile Include="MulticastDelegatePublicSealedVoEnBoFIVoObCBInIPIn1.cs" />
+    <Compile Include="MulticastDelegatePublicSealedVoEnFIEnVoObCBInIPIn0.cs" />
+    <Compile Include="MulticastDelegatePublicSealedVoEnFIEnVoObCBInIPIn1.cs" />
+    <Compile Include="MulticastDelegatePublicSealedVoEnFIVoObCBInIKInBe0.cs" />
+    <Compile Include="MulticastDelegatePublicSealedVoEnFIVoObCBInIKInBe1.cs" />
+    <Compile Include="MulticastDelegatePublicSealedVoEnInInEnUnique.cs" />
+    <Compile Include="MulticastDelegatePublicSealedVoEnVeSiUnique.cs" />
+    <Compile Include="MulticastDelegatePublicSealedVoUnique.cs" />
+    <Compile Include="NameButtonControl.cs" />
+    <Compile Include="Note.cs" />
+    <Compile Include="NoteAnimation.cs" />
+    <Compile Include="NoteObject.cs" />
+    <Compile Include="NoteOperations.cs" />
+    <Compile Include="NoteSettings.cs" />
+    <Compile Include="NoteTextureSettings.cs" />
+    <Compile Include="Object1PublicAbstractStTePJFGStAGStUnique.cs" />
+    <Compile Include="Object1PublicAnLMStMGInCDGLInBoAMUnique.cs" />
+    <Compile Include="Object1PublicBoLIEEStMHInAOPCInVoUnique.cs" />
+    <Compile Include="Object1PublicBoLIHHVoMIInEGStMHAO0.cs" />
+    <Compile Include="Object1PublicBoLIHHVoMIInEGStMHAO1.cs" />
+    <Compile Include="Object1PublicBoLIPCVoMIInEGStNHGAUnique.cs" />
+    <Compile Include="Object1PublicBoLIVoDEFfHHMIVoInEGUnique.cs" />
+    <Compile Include="Object1PublicBoOGGMBoBNBoBoUnique.cs" />
+    <Compile Include="Object1PublicByBIUnique.cs" />
+    <Compile Include="Object1PublicByJFInBMUnique.cs" />
+    <Compile Include="Object1PublicByJOStKNInDFUnique.cs" />
+    <Compile Include="Object1PublicFDStKFInCJFIStJLInOGUnique.cs" />
+    <Compile Include="Object1PublicFDStOGVoEGMIStInBDVoUnique.cs" />
+    <Compile Include="Object1PublicFDStVoBDKNStFfOGEGVoUnique.cs" />
+    <Compile Include="Object1PublicFDStVoDEKNStFfLKEGVo0.cs" />
+    <Compile Include="Object1PublicFDStVoDEKNStFfLKEGVo1.cs" />
+    <Compile Include="Object1PublicFDStVoDEKNStFfLKEGVo2.cs" />
+    <Compile Include="Object1PublicFDStVoDEKNStFfLKEGVo3.cs" />
+    <Compile Include="Object1PublicFiOGTePJStNHDi2InANUnique.cs" />
+    <Compile Include="Object1PublicInBBJNInEFStHHInBEDLUnique.cs" />
+    <Compile Include="Object1PublicInEOHPInStOMThLIOFStUnique.cs" />
+    <Compile Include="Object1PublicInKHFAInUnique.cs" />
+    <Compile Include="Object1PublicLi1ObCGLi1ObDAHFLiUnique.cs" />
+    <Compile Include="Object1PublicObCJInNAOMObUnique.cs" />
+    <Compile Include="Object1PublicObGOTePJDi2InStANUnique.cs" />
+    <Compile Include="Object1PublicObLEByKCOOObInCHUnique.cs" />
+    <Compile Include="Object1PublicOGVoEGStMIInBDVoKNStUnique.cs" />
+    <Compile Include="Object1PublicPrOGDi2InStANKJStUnique.cs" />
+    <Compile Include="Object1PublicPrOGTePJDi2InStANUnique.cs" />
+    <Compile Include="Object1PublicSiGIOOObIBVeNMKFObIBUnique.cs" />
+    <Compile Include="Object1PublicSiGIPFObIBVeGCJEObDDUnique.cs" />
+    <Compile Include="Object1PublicSiGIVoKBObIBVeFNCAObUnique.cs" />
+    <Compile Include="Object1PublicSiOGGMSiBNMASiPJFCSiUnique.cs" />
+    <Compile Include="Object1PublicStCJThDJLi1OFStObKFUnique.cs" />
+    <Compile Include="Object1PublicStCJThDJLi1OFStPrOG0.cs" />
+    <Compile Include="Object1PublicStCJThDJLi1OFStPrOG1.cs" />
+    <Compile Include="Object1PublicVoBDStKNFfFDOGStEGVoUnique.cs" />
+    <Compile Include="Object1PublicVoDEStKNFfFDLKStEGVoUnique.cs" />
+    <Compile Include="Object2PrivateByIFHBByJOJFNBByInOJUnique.cs" />
+    <Compile Include="Object2PublicByBIKIByUnique.cs" />
+    <Compile Include="Object2PublicByKFBDByHBPMInByBFPBUnique.cs" />
+    <Compile Include="Object2PublicByKIByUnique.cs" />
+    <Compile Include="Object2PublicDi2InStANUnique.cs" />
+    <Compile Include="Object2PublicInBGIJInDoIKUnique.cs" />
+    <Compile Include="Object2PublicObBKEKObInKGEDInCGInUnique.cs" />
+    <Compile Include="Object2PublicSBAPByMGDKSBInPLUnique.cs" />
+    <Compile Include="Object2PublicStECGNStUnique.cs" />
+    <Compile Include="Object2PublicUIIHUnique.cs" />
+    <Compile Include="ObjectPrivateDi2InCoDIBoPNJHInBOUnique.cs" />
+    <Compile Include="ObjectPrivateObCNUnique.cs" />
+    <Compile Include="ObjectPrivateUnique.cs" />
+    <Compile Include="ObjectPublicAbstractBoFfBCBoOCJNFfBoUnique.cs" />
+    <Compile Include="ObjectPublicAbstractBoFfBoDCKICKBoFfAMBoUnique.cs" />
+    <Compile Include="ObjectPublicAbstractBoFfInDiIn2BBFDBCInUnique.cs" />
+    <Compile Include="ObjectPublicAbstractIDisposableInDPLJInStCDFfLi1ByUnique.cs" />
+    <Compile Include="ObjectPublicAbstractIDisposableInDPLJInStJOLi1ByBoUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedBCMeHHSiMHAOSiSiUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedBGTeLJNPTeSiMJEASiABUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedCFDoJKInJOCMInSiCFDoUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedCIByKIECByInNKMJInBIUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedDGIE1FiKCDiGDStPCTUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedFFGaGOReIFUnVoFFFAIFUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedFNSiEBIE1GCSiInJCStUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedGC53HBStCN23HBStUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedGJBoCNCaOCLi1RaGMGJUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedInDHADInJEBCAIInMIGGUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedJEStPM64LNStUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedJJ94PPTrUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedKCByJLNKByInGEKFInBKUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedKCVoJMLi14DJStCADOUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedLi1ObLi1EAJPLi1ObUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedLi1ObMDUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedNBVoJEObNAStDLHHVoJEUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedObDEUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedObEEUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedObPPJCObUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedPDIE1SiDNJEIE1SiAcUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedStBMFNStELNJNMStAEADUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedStEAUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedTePEKCTeUnique.cs" />
+    <Compile Include="ObjectPublicAbstractSealedVeGCNGVeDCCBLCVePOKOUnique.cs" />
+    <Compile Include="ObjectPublicAc2ByObGBLi1AJObKBUnique.cs" />
+    <Compile Include="ObjectPublicArEIGAObBNVeEBKOObBNUnique.cs" />
+    <Compile Include="ObjectPublicArEIIEObBNVeCDKJObBNUnique.cs" />
+    <Compile Include="ObjectPublicArEIPCOOArDEObBNArSiUnique.cs" />
+    <Compile Include="ObjectPublicBoCPCoIPInPAELInIHMBUnique.cs" />
+    <Compile Include="ObjectPublicBoGBCoMFInPLKDInDDJHUnique.cs" />
+    <Compile Include="ObjectPublicBoGNCoCBInFDJEInKDInUnique.cs" />
+    <Compile Include="ObjectPublicBoHJCoOHInHIBPInUnique.cs" />
+    <Compile Include="ObjectPublicBoJMCoMKInIKINInUnique.cs" />
+    <Compile Include="ObjectPublicBoKFCoHDInOJANInEBBPUnique.cs" />
+    <Compile Include="ObjectPublicDi2StObKONODi2StFDUnique.cs" />
+    <Compile Include="ObjectPublicDoFEIEDoFNNKGADoPFIOUnique.cs" />
+    <Compile Include="ObjectPublicEABoGPVeDKSiAHLOVeFDUnique.cs" />
+    <Compile Include="ObjectPublicENStFLByMEKAByNOStFLUnique.cs" />
+    <Compile Include="ObjectPublicGFVeEPNPVeFPLILOVeEPUnique.cs" />
+    <Compile Include="ObjectPublicICloneableObALInMDENInBPSiMHInUnique.cs" />
+    <Compile Include="ObjectPublicIComparer1List1Int32Unique.cs" />
+    <Compile Include="ObjectPublicIComparer1ObfUnique.cs" />
+    <Compile Include="ObjectPublicID2TyObGFStID2TyNDUnique.cs" />
+    <Compile Include="ObjectPublicIDictionary2StringObjectICollection1KeyValuePair.cs" />
+    <Compile Include="ObjectPublicIDisposableInDLReFEMaAHAOMaJMInUnique.cs" />
+    <Compile Include="ObjectPublicIDisposableInHKDLInLi1ObNPJDLiUnique.cs" />
+    <Compile Include="ObjectPublicIDisposableStHDNaEHUnique.cs" />
+    <Compile Include="ObjectPublicIEnumerable1IList1ObfIEnumerableInLILi1ILOb1GKNB.cs" />
+    <Compile Include="ObjectPublicIEnumeratorInBFWaLNObFDObUnique.cs" />
+    <Compile Include="ObjectPublicIList1TICollection1TIEnumerable1TIEnumerableInHE.cs" />
+    <Compile Include="ObjectPublicInDLPNInObStBoKOInBoUnique.cs" />
+    <Compile Include="ObjectPublicInHMCOInLi1MeLFPGMeUnique.cs" />
+    <Compile Include="ObjectPublicInIALi1ObFPUnique.cs" />
+    <Compile Include="ObjectPublicInKMGFInUnique.cs" />
+    <Compile Include="ObjectPublicInObInLBMDInDPONInDGUnique.cs" />
+    <Compile Include="ObjectPublicInPKUnique.cs" />
+    <Compile Include="ObjectPublicKJBoLNStEKMJStGCBoTeUnique.cs" />
+    <Compile Include="ObjectPublicLCVoCGStKFDi2ObStOHUnique.cs" />
+    <Compile Include="ObjectPublicLi1ObInObDaLi1StBoUnique.cs" />
+    <Compile Include="ObjectPublicLi1ObPEAMLi1ObICAJUnique.cs" />
+    <Compile Include="ObjectPublicLi1ObPEAMLi1ObICGLUnique.cs" />
+    <Compile Include="ObjectPublicLIStBFGaLNJPStOABFGaUnique.cs" />
+    <Compile Include="ObjectPublicMeDLADMeObBJStFAJEObUnique.cs" />
+    <Compile Include="ObjectPublicNFVoPBVeGAPJVeSiHGKIUnique.cs" />
+    <Compile Include="ObjectPublicObAKUnique.cs" />
+    <Compile Include="ObjectPublicObBMUIGJNBUIBoIEInLOUnique.cs" />
+    <Compile Include="ObjectPublicObGHInOBJMInPBAOSiInUnique.cs" />
+    <Compile Include="ObjectPublicPJSiJJQuJNLPSiJJQuEPUnique.cs" />
+    <Compile Include="ObjectPublicSiCGJNSiIDHJInSiBEDLUnique.cs" />
+    <Compile Include="ObjectPublicSiCGKHSiFPObGISiUnique.cs" />
+    <Compile Include="ObjectPublicSiCIEKSiDBENIJSiLNIAUnique.cs" />
+    <Compile Include="ObjectPublicSiDFDISiJDHJSiSiUnique.cs" />
+    <Compile Include="ObjectPublicSiEIUnique.cs" />
+    <Compile Include="ObjectPublicSiGLStFGICStPISiCoENUnique.cs" />
+    <Compile Include="ObjectPublicSiJGJASiNCPAHCSiInOEUnique.cs" />
+    <Compile Include="ObjectPublicSiPMInIMABInDGDi2InUnique.cs" />
+    <Compile Include="ObjectPublicStBBKPStBLJAPKStMCKFUnique.cs" />
+    <Compile Include="ObjectPublicStBFMJStEOPOIFStBoLKUnique.cs" />
+    <Compile Include="ObjectPublicStBoStLi1ObCMOCECStUnique.cs" />
+    <Compile Include="ObjectPublicStDJDFStFBCoGGStInIIUnique.cs" />
+    <Compile Include="ObjectPublicStDJInCJBoKAAc1PHStUnique.cs" />
+    <Compile Include="ObjectPublicStHIBoMDUnique.cs" />
+    <Compile Include="ObjectPublicStInBGInStHAAJStAKInUnique.cs" />
+    <Compile Include="ObjectPublicStObStLi1PMStObKAGFUnique.cs" />
+    <Compile Include="ObjectPublicStPMBoEEGMBoNINPNEBoUnique.cs" />
+    <Compile Include="ObjectPublicTBIInLHGPTUnique.cs" />
+    <Compile Include="ObjectPublicTeIJInDDKGInJMPBJEInUnique.cs" />
+    <Compile Include="ObjectPublicTeOCInHMJAInEHBGDoInUnique.cs" />
+    <Compile Include="ObjectPublicVo0.cs" />
+    <Compile Include="ObjectPublicVo1.cs" />
+    <Compile Include="ObjectPublicVoGFIE170T1IBIETUnique.cs" />
+    <Compile Include="ParticleAnimation.cs" />
+    <Compile Include="ParticleSettings.cs" />
+    <Compile Include="PianoKey.cs" />
+    <Compile Include="Preferences.cs" />
+    <Compile Include="PresetButtonControl.cs" />
+    <Compile Include="PresetGallery.cs" />
+    <Compile Include="PrivateImplementationDetailsKQPLETG\__BB_OBFUSCATOR_VERSION_3_12_0.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PropertyAttributePublicStBFObELFCObHIIIHDObUnique.cs" />
+    <Compile Include="Purchaser.cs" />
+    <Compile Include="Readme.cs" />
+    <Compile Include="RenderHeads\Media\AVProLiveCamera\AVProLiveCamera.cs" />
+    <Compile Include="RenderHeads\Media\AVProLiveCamera\AVProLiveCameraGrabber.cs" />
+    <Compile Include="RenderHeads\Media\AVProLiveCamera\AVProLiveCameraGUIDisplay.cs" />
+    <Compile Include="RenderHeads\Media\AVProLiveCamera\AVProLiveCameraManager.cs" />
+    <Compile Include="RenderHeads\Media\AVProLiveCamera\AVProLiveCameraMaterialApply.cs" />
+    <Compile Include="RenderHeads\Media\AVProLiveCamera\AVProLiveCameraMeshApply.cs" />
+    <Compile Include="RenderHeads\Media\AVProLiveCamera\AVProLiveCameraUGUIComponent.cs" />
+    <Compile Include="RenderHeads\Media\AVProLiveCamera\Demos\AutoRotate.cs" />
+    <Compile Include="RenderHeads\Media\AVProLiveCamera\Demos\AVProLiveCameraCameraExplorerDemo.cs" />
+    <Compile Include="RenderHeads\Media\AVProLiveCamera\Demos\AVProLiveCameraMaterialMappingDemo.cs" />
+    <Compile Include="RenderHeads\Media\AVProLiveCamera\Demos\DemoInfo.cs" />
+    <Compile Include="RenderHeads\Media\AVProLiveCamera\Demos\QuickDeviceMenu.cs" />
+    <Compile Include="ResetButton.cs" />
+    <Compile Include="ResetSettings.cs" />
+    <Compile Include="Rotation.cs" />
+    <Compile Include="SaberSettings.cs" />
+    <Compile Include="SaveSettingsCheckbox.cs" />
+    <Compile Include="SaveSettingsCheckboxGroup.cs" />
+    <Compile Include="SaveSettingsCheckboxPanel.cs" />
+    <Compile Include="SaveUI.cs" />
+    <Compile Include="SceneSingleton.cs" />
+    <Compile Include="ScrollRectNoDrag.cs" />
+    <Compile Include="SeeMusicCellView.cs" />
+    <Compile Include="SeeMusicObjectSave.cs" />
+    <Compile Include="SeeMusicPiece.cs" />
+    <Compile Include="SeeMusicSave.cs" />
+    <Compile Include="SeeMusicScrollerController.cs" />
+    <Compile Include="SeeMusicSettingsSave.cs" />
+    <Compile Include="SegmentedControl.cs" />
+    <Compile Include="SerializableColor.cs" />
+    <Compile Include="SettingsAdvanced.cs" />
+    <Compile Include="SettingsColor.cs" />
+    <Compile Include="SettingsIndicator.cs" />
+    <Compile Include="SettingsInput.cs" />
+    <Compile Include="SettingsPanelClass.cs" />
+    <Compile Include="SettingsPiece.cs" />
+    <Compile Include="SettingsPlayer.cs" />
+    <Compile Include="SettingsVisual.cs" />
+    <Compile Include="SkeletonIRVExample.cs" />
+    <Compile Include="SliderControl.cs" />
+    <Compile Include="SnapshotCamera.cs" />
+    <Compile Include="SpecialAlert.cs" />
+    <Compile Include="Subscription.cs" />
+    <Compile Include="SwitchControl.cs" />
+    <Compile Include="Syncer.cs" />
+    <Compile Include="Test.cs" />
+    <Compile Include="Test2.cs" />
+    <Compile Include="TextControl.cs" />
+    <Compile Include="TrackUIObject.cs" />
+    <Compile Include="UIManager.cs" />
+    <Compile Include="UndoButton.cs" />
+    <Compile Include="UnityEngine\UI\Michsky\UI\ModernUIPack\UIGradient.cs" />
+    <Compile Include="UnityMainThreadDispatcher.cs" />
+    <Compile Include="UserReportingConfigureOnly.cs" />
+    <Compile Include="UserReportingMonitor.cs" />
+    <Compile Include="UserReportingPlatformType.cs" />
+    <Compile Include="UserReportingScript.cs" />
+    <Compile Include="UserReportingXRExtensions.cs" />
+    <Compile Include="UTime.cs" />
+    <Compile Include="ValueTypePublicSealedIEquatable1ObfByCAInLJLNInLCByStDLUniqu.cs" />
+    <Compile Include="ValueTypePublicSealedInABSiCHDISiUnique.cs" />
+    <Compile Include="ValueTypePublicSealedInABVeCHDIVeCGOLFESiUnique.cs" />
+    <Compile Include="ValueTypePublicSealedInABVeCHDIVeJAVoDJCNUnique.cs" />
+    <Compile Include="ValueTypePublicSealedInABVeCHSiCJDIVeNBSiUnique.cs" />
+    <Compile Include="ValueTypePublicSealedInABVePFOAVeQuIGEAQuUnique.cs" />
+    <Compile Include="ValueTypePublicSealedInDoStDoLOLHInKLDoCLUnique.cs" />
+    <Compile Include="ValueTypePublicSealedInLi1ObLJLi1ObInKBUnique.cs" />
+    <Compile Include="ValueTypePublicSealedObInStObDaStLGFIInMGUnique.cs" />
+    <Compile Include="ValueTypePublicSealedStBGStCHStStUnique.cs" />
+    <Compile Include="ValueTypePublicSealedStInStILJMFIStInAADIUnique.cs" />
+    <Compile Include="ValueTypePublicSealedStKIStILJMStAKBGStStUnique.cs" />
+    <Compile Include="ValueTypePublicSealedVePFQuFEGPVeCOJBQuTrUnique.cs" />
+    <Compile Include="VideoObject.cs" />
+    <Compile Include="VideoRenderer.cs" />
+    <Compile Include="VideoSettings.cs" />
+    <Compile Include="VisualizerFreq.cs" />
+    <Compile Include="WaveFormDraw.cs" />
+    <Compile Include="Wizard.cs" />
+    <Compile Include="_PrivateImplementationDetails_.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

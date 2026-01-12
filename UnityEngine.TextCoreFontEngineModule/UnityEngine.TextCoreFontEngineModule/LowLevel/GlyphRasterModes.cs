@@ -1,0 +1,37 @@
+﻿using System;
+
+namespace UnityEngine.TextCore.LowLevel
+{
+	// Token: 0x0200005B RID: 91
+	public enum GlyphRasterModes
+	{
+		// Token: 0x0400015E RID: 350
+		RASTER_MODE_8BIT = 1,
+		// Token: 0x0400015F RID: 351
+		RASTER_MODE_MONO,
+		// Token: 0x04000160 RID: 352
+		RASTER_MODE_NO_HINTING = 4,
+		// Token: 0x04000161 RID: 353
+		RASTER_MODE_HINTED = 8,
+		// Token: 0x04000162 RID: 354
+		RASTER_MODE_BITMAP = 16,
+		// Token: 0x04000163 RID: 355
+		RASTER_MODE_SDF = 32,
+		// Token: 0x04000164 RID: 356
+		RASTER_MODE_SDFAA = 64,
+		// Token: 0x04000165 RID: 357
+		RASTER_MODE_MSDF = 256,
+		// Token: 0x04000166 RID: 358
+		RASTER_MODE_MSDFA = 512,
+		// Token: 0x04000167 RID: 359
+		RASTER_MODE_1X = 4096,
+		// Token: 0x04000168 RID: 360
+		RASTER_MODE_8X = 8192,
+		// Token: 0x04000169 RID: 361
+		RASTER_MODE_16X = 16384,
+		// Token: 0x0400016A RID: 362
+		RASTER_MODE_32X = 32768,
+		// Token: 0x0400016B RID: 363
+		RASTER_MODE_COLOR = 65536
+	}
+}

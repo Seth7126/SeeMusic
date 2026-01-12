@@ -1,0 +1,21 @@
+﻿using System;
+
+namespace MidiPlayerTK
+{
+	// Token: 0x020002E8 RID: 744
+	public enum midi_rpn_event
+	{
+		// Token: 0x04006C27 RID: 27687
+		RPN_PITCH_BEND_RANGE,
+		// Token: 0x04006C28 RID: 27688
+		RPN_CHANNEL_FINE_TUNE,
+		// Token: 0x04006C29 RID: 27689
+		RPN_CHANNEL_COARSE_TUNE,
+		// Token: 0x04006C2A RID: 27690
+		RPN_TUNING_PROGRAM_CHANGE,
+		// Token: 0x04006C2B RID: 27691
+		RPN_TUNING_BANK_SELECT,
+		// Token: 0x04006C2C RID: 27692
+		RPN_MODULATION_DEPTH_RANGE
+	}
+}

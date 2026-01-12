@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{5B46520D-3E12-4241-B930-8A90CD4F3A1E}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>RenderHeads.Media.AVProVideo</RootNamespace>
+    <AssemblyName>AVProVideo.Runtime</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Il2CppInterop.Common" />
+    <Reference Include="Il2CppInterop.Runtime" />
+    <Reference Include="Il2Cppmscorlib">
+      <HintPath>..\..\Il2Cppmscorlib.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppSystem.Core">
+      <HintPath>..\..\Il2CppSystem.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>..\..\UnityEngine.AudioModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>..\..\UnityEngine.IMGUIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>..\..\UnityEngine.UnityWebRequestModule.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AlphaPacking.cs" />
+    <Compile Include="Android.cs" />
+    <Compile Include="ApplyToBase.cs" />
+    <Compile Include="ApplyToMaterial.cs" />
+    <Compile Include="ApplyToMesh.cs" />
+    <Compile Include="Audio360ChannelMode.cs" />
+    <Compile Include="AudioChannelMaskFlags.cs" />
+    <Compile Include="AudioChannelMixer.cs" />
+    <Compile Include="AudioOutput.cs" />
+    <Compile Include="AudioOutputManager.cs" />
+    <Compile Include="AudioTrack.cs" />
+    <Compile Include="AudioTracks.cs" />
+    <Compile Include="AuthData.cs" />
+    <Compile Include="BaseMediaPlayer.cs" />
+    <Compile Include="BufferedFrameSelectionMode.cs" />
+    <Compile Include="BufferedFramesState.cs" />
+    <Compile Include="CachedMediaStatus.cs" />
+    <Compile Include="DisplayIMGUI.cs" />
+    <Compile Include="ErrorCode.cs" />
+    <Compile Include="ExternalPlaybackVideoGravity.cs" />
+    <Compile Include="FileFormat.cs" />
+    <Compile Include="Helper.cs" />
+    <Compile Include="HttpHeader.cs" />
+    <Compile Include="HttpHeaderData.cs" />
+    <Compile Include="IAudioTracks.cs" />
+    <Compile Include="IBufferedDisplay.cs" />
+    <Compile Include="IMediaCache.cs" />
+    <Compile Include="IMediaControl.cs" />
+    <Compile Include="IMediaInfo.cs" />
+    <Compile Include="IMediaPlayer.cs" />
+    <Compile Include="IMediaSubtitles.cs" />
+    <Compile Include="ITextTracks.cs" />
+    <Compile Include="ITextureProducer.cs" />
+    <Compile Include="IVideoTracks.cs" />
+    <Compile Include="KeyAuthData.cs" />
+    <Compile Include="LazyShaderProperty.cs" />
+    <Compile Include="MediaCachingOptions.cs" />
+    <Compile Include="MediaHints.cs" />
+    <Compile Include="MediaPath.cs" />
+    <Compile Include="MediaPathType.cs" />
+    <Compile Include="MediaPlayer.cs" />
+    <Compile Include="MediaPlayerEvent.cs" />
+    <Compile Include="MediaPlayerLoadEvent.cs" />
+    <Compile Include="MediaPlaylist.cs" />
+    <Compile Include="MediaReference.cs" />
+    <Compile Include="MediaSource.cs" />
+    <Compile Include="NullMediaPlayer.cs" />
+    <Compile Include="OptionsAppleExtensions.cs" />
+    <Compile Include="Orientation.cs" />
+    <Compile Include="OverrideMode.cs" />
+    <Compile Include="Platform.cs" />
+    <Compile Include="PlaybackQualityStats.cs" />
+    <Compile Include="PlaybackState.cs" />
+    <Compile Include="PlaylistMediaPlayer.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Resampler.cs" />
+    <Compile Include="ResolveToRenderTexture.cs" />
+    <Compile Include="StereoEye.cs" />
+    <Compile Include="StereoPacking.cs" />
+    <Compile Include="Subtitle.cs" />
+    <Compile Include="SubtitlePlayer.cs" />
+    <Compile Include="SubtitleUtils.cs" />
+    <Compile Include="TextCue.cs" />
+    <Compile Include="TextTrack.cs" />
+    <Compile Include="TextTracks.cs" />
+    <Compile Include="TextureFlags.cs" />
+    <Compile Include="TextureFrame.cs" />
+    <Compile Include="TextureGamma.cs" />
+    <Compile Include="TimeRange.cs" />
+    <Compile Include="TimeRanges.cs" />
+    <Compile Include="TrackBase.cs" />
+    <Compile Include="TrackCollection.2.cs" />
+    <Compile Include="TrackCollection.cs" />
+    <Compile Include="TrackType.cs" />
+    <Compile Include="TransparencyMode.cs" />
+    <Compile Include="UpdateMultiPassStereo.cs" />
+    <Compile Include="VideoMapping.cs" />
+    <Compile Include="VideoRender.cs" />
+    <Compile Include="VideoResolveOptions.cs" />
+    <Compile Include="VideoTrack.cs" />
+    <Compile Include="VideoTracks.cs" />
+    <Compile Include="WebGL.cs" />
+    <Compile Include="Windows.cs" />
+    <Compile Include="WindowsMediaPlayer.cs" />
+    <Compile Include="WindowsRtMediaPlayer.cs" />
+    <Compile Include="WindowsUWP.cs" />
+    <Compile Include="_PrivateImplementationDetails_.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

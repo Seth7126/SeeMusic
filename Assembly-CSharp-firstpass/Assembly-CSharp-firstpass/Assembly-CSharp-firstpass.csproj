@@ -1,0 +1,192 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A43C0922-66B0-423D-836F-BB4A8CEAFFA9}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Assembly-CSharp-firstpass</RootNamespace>
+    <AssemblyName>Assembly-CSharp-firstpass</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Il2CppInterop.Common" />
+    <Reference Include="Il2CppInterop.Runtime" />
+    <Reference Include="Il2Cppmscorlib">
+      <HintPath>..\..\Il2Cppmscorlib.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppSystem">
+      <HintPath>..\..\Il2CppSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppSystem.Core">
+      <HintPath>..\..\Il2CppSystem.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="ImaginationOverflow.UniversalFileAssociation.Core">
+      <HintPath>..\..\ImaginationOverflow.UniversalFileAssociation.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AssetBundleModule">
+      <HintPath>..\..\UnityEngine.AssetBundleModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>..\..\UnityEngine.AudioModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>..\..\UnityEngine.ParticleSystemModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.Physics2DModule">
+      <HintPath>..\..\UnityEngine.Physics2DModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>..\..\UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>..\..\UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>..\..\UnityEngine.UIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>..\..\UnityEngine.UnityWebRequestModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestWWWModule">
+      <HintPath>..\..\UnityEngine.UnityWebRequestWWWModule.dll</HintPath>
+    </Reference>
+    <Reference Include="__Generated">
+      <HintPath>..\..\__Generated.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Beebyte\Obfuscator\DoNotFakeAttribute.cs" />
+    <Compile Include="Beebyte\Obfuscator\MessageCode.cs" />
+    <Compile Include="Beebyte\Obfuscator\ObfuscateLiteralsAttribute.cs" />
+    <Compile Include="Beebyte\Obfuscator\RenameAttribute.cs" />
+    <Compile Include="Beebyte\Obfuscator\ReplaceLiteralsWithNameAttribute.cs" />
+    <Compile Include="Beebyte\Obfuscator\SkipAttribute.cs" />
+    <Compile Include="Beebyte\Obfuscator\SkipRenameAttribute.cs" />
+    <Compile Include="Beebyte\Obfuscator\SuppressLogAttribute.cs" />
+    <Compile Include="BetterStreamingAssets.cs" />
+    <Compile Include="Better\StreamingAssets\BSA_TestSceneGUI.cs" />
+    <Compile Include="Better\StreamingAssets\PathUtil.cs" />
+    <Compile Include="Better\StreamingAssets\SubReadOnlyStream.cs" />
+    <Compile Include="Better\StreamingAssets\ZipArchive\Zip64EndOfCentralDirectoryLocator.cs" />
+    <Compile Include="Better\StreamingAssets\ZipArchive\Zip64EndOfCentralDirectoryRecord.cs" />
+    <Compile Include="Better\StreamingAssets\ZipArchive\Zip64ExtraField.cs" />
+    <Compile Include="Better\StreamingAssets\ZipArchive\ZipArchiveException.cs" />
+    <Compile Include="Better\StreamingAssets\ZipArchive\ZipArchiveUtils.cs" />
+    <Compile Include="Better\StreamingAssets\ZipArchive\ZipCentralDirectoryFileHeader.cs" />
+    <Compile Include="Better\StreamingAssets\ZipArchive\ZipEndOfCentralDirectoryBlock.cs" />
+    <Compile Include="Better\StreamingAssets\ZipArchive\ZipGenericExtraField.cs" />
+    <Compile Include="Better\StreamingAssets\ZipArchive\ZipHelper.cs" />
+    <Compile Include="Better\StreamingAssets\ZipArchive\ZipLocalFileHeader.cs" />
+    <Compile Include="Crosstales\Common\Model\Enum\Platform.cs" />
+    <Compile Include="Crosstales\Common\Model\Enum\SampleRate.cs" />
+    <Compile Include="Crosstales\Common\Util\BaseConstants.cs" />
+    <Compile Include="Crosstales\Common\Util\BaseHelper.cs" />
+    <Compile Include="Crosstales\Common\Util\CTPlayerPrefs.cs" />
+    <Compile Include="Crosstales\Common\Util\CTProcess.cs" />
+    <Compile Include="Crosstales\Common\Util\CTProcessStartInfo.cs" />
+    <Compile Include="Crosstales\Common\Util\CTWebClient.cs" />
+    <Compile Include="Crosstales\Common\Util\FileHelper.cs" />
+    <Compile Include="Crosstales\Common\Util\MemoryCacheStream.cs" />
+    <Compile Include="Crosstales\Common\Util\NativeMethods.cs" />
+    <Compile Include="Crosstales\Common\Util\NetworkHelper.cs" />
+    <Compile Include="Crosstales\Common\Util\PlatformController.cs" />
+    <Compile Include="Crosstales\Common\Util\RandomColor.cs" />
+    <Compile Include="Crosstales\Common\Util\RandomRotator.cs" />
+    <Compile Include="Crosstales\Common\Util\RandomScaler.cs" />
+    <Compile Include="Crosstales\Common\Util\Singleton.cs" />
+    <Compile Include="Crosstales\Common\Util\SingletonHelper.cs" />
+    <Compile Include="Crosstales\Common\Util\XmlHelper.cs" />
+    <Compile Include="Crosstales\ExtensionMethods.cs" />
+    <Compile Include="Crosstales\FB\ExtensionFilter.cs" />
+    <Compile Include="Crosstales\FB\FileBrowser.cs" />
+    <Compile Include="Crosstales\FB\OnOpenFilesCompleted.cs" />
+    <Compile Include="Crosstales\FB\OnOpenFoldersCompleted.cs" />
+    <Compile Include="Crosstales\FB\OnSaveFileCompleted.cs" />
+    <Compile Include="Crosstales\FB\Tool\PlatformWrapper.cs" />
+    <Compile Include="Crosstales\FB\Tool\PlatformWrapperTuple.cs" />
+    <Compile Include="Crosstales\FB\Util\Config.cs" />
+    <Compile Include="Crosstales\FB\Util\Constants.cs" />
+    <Compile Include="Crosstales\FB\Util\Helper.cs" />
+    <Compile Include="Crosstales\FB\Util\SetupProject.cs" />
+    <Compile Include="Crosstales\FB\WrapperExample.cs" />
+    <Compile Include="Crosstales\FB\WrapperHolder.cs" />
+    <Compile Include="Crosstales\FB\Wrapper\BaseCustomFileBrowser.cs" />
+    <Compile Include="Crosstales\FB\Wrapper\BaseFileBrowser.cs" />
+    <Compile Include="Crosstales\FB\Wrapper\BaseFileBrowserStandalone.cs" />
+    <Compile Include="Crosstales\FB\Wrapper\EnumPrivateSealedvaFO21FOFOFOFOFOFOFOUnique.cs" />
+    <Compile Include="Crosstales\FB\Wrapper\EnumPrivateSealedvaSI10SISISISISISISIUnique.cs" />
+    <Compile Include="Crosstales\FB\Wrapper\FileBrowserGeneric.cs" />
+    <Compile Include="Crosstales\FB\Wrapper\FileBrowserWindows.cs" />
+    <Compile Include="Crosstales\FB\Wrapper\IFileBrowser.cs" />
+    <Compile Include="Crosstales\FB\Wrapper\NativeMethods.cs" />
+    <Compile Include="FileAssociationExample.cs" />
+    <Compile Include="LinkListeneriOS.cs" />
+    <Compile Include="OpenLinkBehaviour.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="VLB\AttenuationEquation.cs" />
+    <Compile Include="VLB\BeamGeometry.cs" />
+    <Compile Include="VLB\BlendingMode.cs" />
+    <Compile Include="VLB\ColorMode.cs" />
+    <Compile Include="VLB\Config.cs" />
+    <Compile Include="VLB\ConfigOverride.cs" />
+    <Compile Include="VLB\Consts.cs" />
+    <Compile Include="VLB\DynamicOcclusion.cs" />
+    <Compile Include="VLB\FadeOutCameraMode.cs" />
+    <Compile Include="VLB\GlobalMesh.cs" />
+    <Compile Include="VLB\GpuInstancing.cs" />
+    <Compile Include="VLB\HighlightNullAttribute.cs" />
+    <Compile Include="VLB\MaterialKeywordSRP.cs" />
+    <Compile Include="VLB\MaterialManager.cs" />
+    <Compile Include="VLB\MeshGenerator.cs" />
+    <Compile Include="VLB\MeshType.cs" />
+    <Compile Include="VLB\Noise3D.cs" />
+    <Compile Include="VLB\NoiseMode.cs" />
+    <Compile Include="VLB\OccluderDimensions.cs" />
+    <Compile Include="VLB\PlaneAlignment.cs" />
+    <Compile Include="VLB\RenderingMode.cs" />
+    <Compile Include="VLB\RenderPipeline.cs" />
+    <Compile Include="VLB\RenderQueue.cs" />
+    <Compile Include="VLB\ShaderProperties.cs" />
+    <Compile Include="VLB\TriggerZone.cs" />
+    <Compile Include="VLB\Utils.cs" />
+    <Compile Include="VLB\Version.cs" />
+    <Compile Include="VLB\VolumetricDustParticles.cs" />
+    <Compile Include="VLB\VolumetricLightBeam.cs" />
+    <Compile Include="VLB_Samples\CameraToggleBeamVisibility.cs" />
+    <Compile Include="VLB_Samples\CheckIfInsideBeam.cs" />
+    <Compile Include="VLB_Samples\FeaturesNotSupportedMessage.cs" />
+    <Compile Include="VLB_Samples\FreeCameraController.cs" />
+    <Compile Include="VLB_Samples\LightGenerator.cs" />
+    <Compile Include="VLB_Samples\Rotater.cs" />
+    <Compile Include="_PrivateImplementationDetails_.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

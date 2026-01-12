@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8C1A184E-21A9-4D64-B63B-629D6AB4DBD1}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>UnityEngine.VFX</RootNamespace>
+    <AssemblyName>Unity.VisualEffectGraph.Runtime</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Il2CppInterop.Common" />
+    <Reference Include="Il2CppInterop.Runtime" />
+    <Reference Include="Il2Cppmscorlib">
+      <HintPath>..\..\Il2Cppmscorlib.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Timeline">
+      <HintPath>..\..\Unity.Timeline.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>..\..\UnityEngine.AudioModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>..\..\UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TerrainModule">
+      <HintPath>..\..\UnityEngine.TerrainModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>..\..\UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.VFXModule">
+      <HintPath>..\..\UnityEngine.VFXModule.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="IncrementStripIndexOnStart.cs" />
+    <Compile Include="LoopAndDelay.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SDF\MeshToSDFBaker.cs" />
+    <Compile Include="SetSpawnTime.cs" />
+    <Compile Include="SpawnOverDistance.cs" />
+    <Compile Include="Utility\ExposedProperty.cs" />
+    <Compile Include="Utility\VFXAudioSpectrumBinder.cs" />
+    <Compile Include="Utility\VFXBinderAttribute.cs" />
+    <Compile Include="Utility\VFXBinderBase.cs" />
+    <Compile Include="Utility\VFXEnabledBinder.cs" />
+    <Compile Include="Utility\VFXEventBinderBase.cs" />
+    <Compile Include="Utility\VFXHierarchyAttributeMapBinder.cs" />
+    <Compile Include="Utility\VFXInputAxisBinder.cs" />
+    <Compile Include="Utility\VFXInputButtonBinder.cs" />
+    <Compile Include="Utility\VFXInputKeyBinder.cs" />
+    <Compile Include="Utility\VFXInputMouseBinder.cs" />
+    <Compile Include="Utility\VFXInputTouchBinder.cs" />
+    <Compile Include="Utility\VFXLightBinder.cs" />
+    <Compile Include="Utility\VFXMouseEventBinder.cs" />
+    <Compile Include="Utility\VFXMultiplePositionBinder.cs" />
+    <Compile Include="Utility\VFXOutputEventAbstractHandler.cs" />
+    <Compile Include="Utility\VFXPlaneBinder.cs" />
+    <Compile Include="Utility\VFXPositionBinder.cs" />
+    <Compile Include="Utility\VFXPreviousPositionBinder.cs" />
+    <Compile Include="Utility\VFXPropertyBinder.cs" />
+    <Compile Include="Utility\VFXPropertyBindingAttribute.cs" />
+    <Compile Include="Utility\VFXRaycastBinder.cs" />
+    <Compile Include="Utility\VFXRigidBodyCollisionEventBinder.cs" />
+    <Compile Include="Utility\VFXSphereBinder.cs" />
+    <Compile Include="Utility\VFXTerrainBinder.cs" />
+    <Compile Include="Utility\VFXTransformBinder.cs" />
+    <Compile Include="Utility\VFXTriggerEventBinder.cs" />
+    <Compile Include="Utility\VFXUIDropdownBinder.cs" />
+    <Compile Include="Utility\VFXUISliderBinder.cs" />
+    <Compile Include="Utility\VFXUIToggleBinder.cs" />
+    <Compile Include="Utility\VFXVelocityBinder.cs" />
+    <Compile Include="Utility\VFXVisibilityEventBinder.cs" />
+    <Compile Include="VFXRuntimeResources.cs" />
+    <Compile Include="VFXTypeAttribute.cs" />
+    <Compile Include="VisualEffectActivationBehaviour.cs" />
+    <Compile Include="VisualEffectActivationClip.cs" />
+    <Compile Include="VisualEffectActivationMixerBehaviour.cs" />
+    <Compile Include="VisualEffectActivationTrack.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

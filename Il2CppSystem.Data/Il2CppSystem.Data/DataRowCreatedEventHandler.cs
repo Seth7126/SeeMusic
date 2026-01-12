@@ -1,0 +1,90 @@
+﻿using System;
+using Il2CppInterop.Common.Attributes;
+using Il2CppInterop.Runtime;
+
+namespace Il2CppSystem.Data
+{
+	// Token: 0x0200003C RID: 60
+	public sealed class DataRowCreatedEventHandler : MulticastDelegate
+	{
+		// Token: 0x060004AE RID: 1198 RVA: 0x0001DE6C File Offset: 0x0001C06C
+		[CallerCount(77)]
+		[CachedScanResults(RefRangeStart = 20747, RefRangeEnd = 20824, XrefRangeStart = 20747, XrefRangeEnd = 20824, MetadataInitTokenRva = 0L, MetadataInitFlagRva = 0L)]
+		public unsafe DataRowCreatedEventHandler(Object @object, IntPtr method)
+			: this(IL2CPP.il2cpp_object_new(Il2CppClassPointerStore<DataRowCreatedEventHandler>.NativeClassPtr))
+		{
+			IntPtr* ptr;
+			checked
+			{
+				ptr = stackalloc IntPtr[unchecked((UIntPtr)2) * (UIntPtr)sizeof(IntPtr)];
+				*ptr = IL2CPP.Il2CppObjectBaseToPtr(@object);
+			}
+			ptr[checked(unchecked((UIntPtr)1) * (UIntPtr)sizeof(IntPtr)) / (UIntPtr)sizeof(IntPtr)] = ref method;
+			IntPtr intPtr2;
+			IntPtr intPtr = IL2CPP.il2cpp_runtime_invoke(DataRowCreatedEventHandler.NativeMethodInfoPtr__ctor_Public_Void_Object_IntPtr_0, IL2CPP.Il2CppObjectBaseToPtrNotNull(this), (void**)ptr, ref intPtr2);
+			Il2CppException.RaiseExceptionIfNecessary(intPtr2);
+		}
+
+		// Token: 0x060004AF RID: 1199 RVA: 0x0001DEE4 File Offset: 0x0001C0E4
+		[CallerCount(0)]
+		public unsafe void Invoke(Object sender, DataRow r)
+		{
+			IL2CPP.Il2CppObjectBaseToPtrNotNull(this);
+			IntPtr* ptr;
+			checked
+			{
+				ptr = stackalloc IntPtr[unchecked((UIntPtr)2) * (UIntPtr)sizeof(IntPtr)];
+				*ptr = IL2CPP.Il2CppObjectBaseToPtr(sender);
+			}
+			ptr[checked(unchecked((UIntPtr)1) * (UIntPtr)sizeof(IntPtr)) / (UIntPtr)sizeof(IntPtr)] = IL2CPP.Il2CppObjectBaseToPtr(r);
+			IntPtr intPtr2;
+			IntPtr intPtr = IL2CPP.il2cpp_runtime_invoke(DataRowCreatedEventHandler.NativeMethodInfoPtr_Invoke_Public_Virtual_New_Void_Object_DataRow_0, IL2CPP.Il2CppObjectBaseToPtrNotNull(this), (void**)ptr, ref intPtr2);
+			Il2CppException.RaiseExceptionIfNecessary(intPtr2);
+		}
+
+		// Token: 0x060004B0 RID: 1200 RVA: 0x0001DF58 File Offset: 0x0001C158
+		// Note: this type is marked as 'beforefieldinit'.
+		static DataRowCreatedEventHandler()
+		{
+			Il2CppClassPointerStore<DataRowCreatedEventHandler>.NativeClassPtr = IL2CPP.GetIl2CppClass("System.Data.dll", "System.Data", "DataRowCreatedEventHandler");
+			DataRowCreatedEventHandler.NativeMethodInfoPtr__ctor_Public_Void_Object_IntPtr_0 = IL2CPP.GetIl2CppMethodByToken(Il2CppClassPointerStore<DataRowCreatedEventHandler>.NativeClassPtr, 100664107);
+			DataRowCreatedEventHandler.NativeMethodInfoPtr_Invoke_Public_Virtual_New_Void_Object_DataRow_0 = IL2CPP.GetIl2CppMethodByToken(Il2CppClassPointerStore<DataRowCreatedEventHandler>.NativeClassPtr, 100664108);
+		}
+
+		// Token: 0x060004B1 RID: 1201 RVA: 0x0000C312 File Offset: 0x0000A512
+		public DataRowCreatedEventHandler(IntPtr pointer)
+			: base(pointer)
+		{
+		}
+
+		// Token: 0x060004B2 RID: 1202 RVA: 0x0001DFA6 File Offset: 0x0001C1A6
+		public static implicit operator DataRowCreatedEventHandler(Action<Object, DataRow> A_0)
+		{
+			return DelegateSupport.ConvertDelegate<DataRowCreatedEventHandler>(A_0);
+		}
+
+		// Token: 0x060004B3 RID: 1203 RVA: 0x0001DFAE File Offset: 0x0001C1AE
+		public static DataRowCreatedEventHandler operator +(DataRowCreatedEventHandler A_0, DataRowCreatedEventHandler A_1)
+		{
+			return Delegate.Combine(A_0, A_1).Cast<DataRowCreatedEventHandler>();
+		}
+
+		// Token: 0x060004B4 RID: 1204 RVA: 0x0001DFBC File Offset: 0x0001C1BC
+		public static DataRowCreatedEventHandler operator -(DataRowCreatedEventHandler A_0, DataRowCreatedEventHandler A_1)
+		{
+			Delegate delegate2;
+			Delegate @delegate = (delegate2 = Delegate.Remove(A_0, A_1));
+			if (@delegate != null)
+			{
+				delegate2 = @delegate.Cast<DataRowCreatedEventHandler>();
+			}
+			return delegate2;
+		}
+
+		// Token: 0x040003D6 RID: 982
+		private static readonly IntPtr NativeMethodInfoPtr__ctor_Public_Void_Object_IntPtr_0;
+
+		// Token: 0x040003D7 RID: 983
+		private static readonly IntPtr NativeMethodInfoPtr_Invoke_Public_Virtual_New_Void_Object_DataRow_0;
+	}
+}

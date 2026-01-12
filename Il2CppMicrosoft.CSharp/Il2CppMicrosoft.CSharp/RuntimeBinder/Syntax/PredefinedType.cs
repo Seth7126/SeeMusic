@@ -1,0 +1,117 @@
+﻿using System;
+using Il2CppInterop.Common.Attributes;
+
+namespace Il2CppMicrosoft.CSharp.RuntimeBinder.Syntax
+{
+	// Token: 0x02000032 RID: 50
+	[OriginalName("Microsoft.CSharp.dll", "Microsoft.CSharp.RuntimeBinder.Syntax", "PredefinedType")]
+	public enum PredefinedType : uint
+	{
+		// Token: 0x0400025F RID: 607
+		PT_BYTE,
+		// Token: 0x04000260 RID: 608
+		PT_SHORT,
+		// Token: 0x04000261 RID: 609
+		PT_INT,
+		// Token: 0x04000262 RID: 610
+		PT_LONG,
+		// Token: 0x04000263 RID: 611
+		PT_FLOAT,
+		// Token: 0x04000264 RID: 612
+		PT_DOUBLE,
+		// Token: 0x04000265 RID: 613
+		PT_DECIMAL,
+		// Token: 0x04000266 RID: 614
+		PT_CHAR,
+		// Token: 0x04000267 RID: 615
+		PT_BOOL,
+		// Token: 0x04000268 RID: 616
+		PT_SBYTE,
+		// Token: 0x04000269 RID: 617
+		PT_USHORT,
+		// Token: 0x0400026A RID: 618
+		PT_UINT,
+		// Token: 0x0400026B RID: 619
+		PT_ULONG,
+		// Token: 0x0400026C RID: 620
+		FirstNonSimpleType,
+		// Token: 0x0400026D RID: 621
+		PT_INTPTR = 13U,
+		// Token: 0x0400026E RID: 622
+		PT_UINTPTR,
+		// Token: 0x0400026F RID: 623
+		PT_OBJECT,
+		// Token: 0x04000270 RID: 624
+		PT_STRING,
+		// Token: 0x04000271 RID: 625
+		PT_DELEGATE,
+		// Token: 0x04000272 RID: 626
+		PT_MULTIDEL,
+		// Token: 0x04000273 RID: 627
+		PT_ARRAY,
+		// Token: 0x04000274 RID: 628
+		PT_TYPE,
+		// Token: 0x04000275 RID: 629
+		PT_VALUE,
+		// Token: 0x04000276 RID: 630
+		PT_ENUM,
+		// Token: 0x04000277 RID: 631
+		PT_DATETIME,
+		// Token: 0x04000278 RID: 632
+		PT_IENUMERABLE,
+		// Token: 0x04000279 RID: 633
+		PT_G_IENUMERABLE,
+		// Token: 0x0400027A RID: 634
+		PT_G_OPTIONAL,
+		// Token: 0x0400027B RID: 635
+		PT_G_IQUERYABLE,
+		// Token: 0x0400027C RID: 636
+		PT_G_ICOLLECTION,
+		// Token: 0x0400027D RID: 637
+		PT_G_ILIST,
+		// Token: 0x0400027E RID: 638
+		PT_G_EXPRESSION,
+		// Token: 0x0400027F RID: 639
+		PT_EXPRESSION,
+		// Token: 0x04000280 RID: 640
+		PT_BINARYEXPRESSION,
+		// Token: 0x04000281 RID: 641
+		PT_UNARYEXPRESSION,
+		// Token: 0x04000282 RID: 642
+		PT_CONSTANTEXPRESSION,
+		// Token: 0x04000283 RID: 643
+		PT_PARAMETEREXPRESSION,
+		// Token: 0x04000284 RID: 644
+		PT_MEMBEREXPRESSION,
+		// Token: 0x04000285 RID: 645
+		PT_METHODCALLEXPRESSION,
+		// Token: 0x04000286 RID: 646
+		PT_NEWEXPRESSION,
+		// Token: 0x04000287 RID: 647
+		PT_NEWARRAYEXPRESSION,
+		// Token: 0x04000288 RID: 648
+		PT_INVOCATIONEXPRESSION,
+		// Token: 0x04000289 RID: 649
+		PT_FIELDINFO,
+		// Token: 0x0400028A RID: 650
+		PT_METHODINFO,
+		// Token: 0x0400028B RID: 651
+		PT_CONSTRUCTORINFO,
+		// Token: 0x0400028C RID: 652
+		PT_PROPERTYINFO,
+		// Token: 0x0400028D RID: 653
+		PT_MISSING,
+		// Token: 0x0400028E RID: 654
+		PT_G_IREADONLYLIST,
+		// Token: 0x0400028F RID: 655
+		PT_G_IREADONLYCOLLECTION,
+		// Token: 0x04000290 RID: 656
+		PT_FUNC,
+		// Token: 0x04000291 RID: 657
+		PT_COUNT,
+		// Token: 0x04000292 RID: 658
+		PT_VOID,
+		// Token: 0x04000293 RID: 659
+		PT_UNDEFINEDINDEX = 4294967295U
+	}
+}

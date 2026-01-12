@@ -1,0 +1,136 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{DA75082D-F604-4D8D-9654-D36E6AD30FD3}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>AudioSynthesis</RootNamespace>
+    <AssemblyName>csharpsynth</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Il2CppInterop.Common" />
+    <Reference Include="Il2CppInterop.Runtime" />
+    <Reference Include="Il2Cppmscorlib">
+      <HintPath>..\..\Il2Cppmscorlib.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppSystem">
+      <HintPath>..\..\Il2CppSystem.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Bank\AssetManager.cs" />
+    <Compile Include="Bank\Components\Envelope.cs" />
+    <Compile Include="Bank\Components\EnvelopeStateEnum.cs" />
+    <Compile Include="Bank\Components\Filter.cs" />
+    <Compile Include="Bank\Components\FilterTypeEnum.cs" />
+    <Compile Include="Bank\Components\GeneratorStateEnum.cs" />
+    <Compile Include="Bank\Components\Generators\Generator.cs" />
+    <Compile Include="Bank\Components\Generators\GeneratorParameters.cs" />
+    <Compile Include="Bank\Components\Generators\SampleGenerator.cs" />
+    <Compile Include="Bank\Components\Generators\SawGenerator.cs" />
+    <Compile Include="Bank\Components\Generators\SineGenerator.cs" />
+    <Compile Include="Bank\Components\Generators\SquareGenerator.cs" />
+    <Compile Include="Bank\Components\Generators\TriangleGenerator.cs" />
+    <Compile Include="Bank\Components\Generators\WhiteNoiseGenerator.cs" />
+    <Compile Include="Bank\Components\InterpolationEnum.cs" />
+    <Compile Include="Bank\Components\Lfo.cs" />
+    <Compile Include="Bank\Components\LfoStateEnum.cs" />
+    <Compile Include="Bank\Components\LoopModeEnum.cs" />
+    <Compile Include="Bank\Components\WaveformEnum.cs" />
+    <Compile Include="Bank\DescriptorList.cs" />
+    <Compile Include="Bank\Descriptors\CustomDescriptor.cs" />
+    <Compile Include="Bank\Descriptors\EnvelopeDescriptor.cs" />
+    <Compile Include="Bank\Descriptors\FilterDescriptor.cs" />
+    <Compile Include="Bank\Descriptors\GeneratorDescriptor.cs" />
+    <Compile Include="Bank\Descriptors\LfoDescriptor.cs" />
+    <Compile Include="Bank\PatchAsset.cs" />
+    <Compile Include="Bank\PatchBank.cs" />
+    <Compile Include="Bank\Patches\BasicPatch.cs" />
+    <Compile Include="Bank\Patches\Fm2Patch.cs" />
+    <Compile Include="Bank\Patches\MultiPatch.cs" />
+    <Compile Include="Bank\Patches\Patch.cs" />
+    <Compile Include="Bank\Patches\Sf2Patch.cs" />
+    <Compile Include="Bank\Patches\SfzPatch.cs" />
+    <Compile Include="Bank\SampleDataAsset.cs" />
+    <Compile Include="IResource.cs" />
+    <Compile Include="Midi\ControllerTypeEnum.cs" />
+    <Compile Include="Midi\MidiEventTypeEnum.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Sf2\Chunks\GeneratorChunk.cs" />
+    <Compile Include="Sf2\Chunks\InstrumentChunk.cs" />
+    <Compile Include="Sf2\Chunks\ModulatorChunk.cs" />
+    <Compile Include="Sf2\Chunks\PresetHeaderChunk.cs" />
+    <Compile Include="Sf2\Chunks\SampleHeaderChunk.cs" />
+    <Compile Include="Sf2\Chunks\ZoneChunk.cs" />
+    <Compile Include="Sf2\ControllerSourceEnum.cs" />
+    <Compile Include="Sf2\DirectionEnum.cs" />
+    <Compile Include="Sf2\Generator.cs" />
+    <Compile Include="Sf2\GeneratorEnum.cs" />
+    <Compile Include="Sf2\Instrument.cs" />
+    <Compile Include="Sf2\Modulator.cs" />
+    <Compile Include="Sf2\ModulatorType.cs" />
+    <Compile Include="Sf2\PolarityEnum.cs" />
+    <Compile Include="Sf2\PresetHeader.cs" />
+    <Compile Include="Sf2\SampleHeader.cs" />
+    <Compile Include="Sf2\Sf2Region.cs" />
+    <Compile Include="Sf2\SFSampleLink.cs" />
+    <Compile Include="Sf2\SoundFont.cs" />
+    <Compile Include="Sf2\SoundFontInfo.cs" />
+    <Compile Include="Sf2\SoundFontPresets.cs" />
+    <Compile Include="Sf2\SoundFontSampleData.cs" />
+    <Compile Include="Sf2\SourceTypeEnum.cs" />
+    <Compile Include="Sf2\TransformEnum.cs" />
+    <Compile Include="Sf2\Zone.cs" />
+    <Compile Include="Synthesis\CCValue.cs" />
+    <Compile Include="Synthesis\MidiMessage.cs" />
+    <Compile Include="Synthesis\PanComponent.cs" />
+    <Compile Include="Synthesis\PanFormulaEnum.cs" />
+    <Compile Include="Synthesis\Synthesizer.cs" />
+    <Compile Include="Synthesis\SynthHelper.cs" />
+    <Compile Include="Synthesis\SynthParameters.cs" />
+    <Compile Include="Synthesis\UnionData.cs" />
+    <Compile Include="Synthesis\Voice.cs" />
+    <Compile Include="Synthesis\VoiceManager.cs" />
+    <Compile Include="Synthesis\VoiceParameters.cs" />
+    <Compile Include="Synthesis\VoiceStateEnum.cs" />
+    <Compile Include="Synthesis\VoiceStealEnum.cs" />
+    <Compile Include="Util\IOHelper.cs" />
+    <Compile Include="Util\Riff\Chunk.cs" />
+    <Compile Include="Util\Riff\RiffTypeChunk.cs" />
+    <Compile Include="Util\Tables.cs" />
+    <Compile Include="Wave\PcmData.cs" />
+    <Compile Include="Wave\PcmData16Bit.cs" />
+    <Compile Include="Wave\PcmData24Bit.cs" />
+    <Compile Include="Wave\PcmData32Bit.cs" />
+    <Compile Include="Wave\PcmData8Bit.cs" />
+    <Compile Include="Wave\WaveHelper.cs" />
+    <Compile Include="_PrivateImplementationDetails_.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

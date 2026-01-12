@@ -1,0 +1,23 @@
+﻿using System;
+
+namespace MidiPlayerTK
+{
+	// Token: 0x0200041B RID: 1051
+	public enum fluid_mod_src
+	{
+		// Token: 0x040099EB RID: 39403
+		FLUID_MOD_NONE,
+		// Token: 0x040099EC RID: 39404
+		FLUID_MOD_VELOCITY = 2,
+		// Token: 0x040099ED RID: 39405
+		FLUID_MOD_KEY,
+		// Token: 0x040099EE RID: 39406
+		FLUID_MOD_KEYPRESSURE = 10,
+		// Token: 0x040099EF RID: 39407
+		FLUID_MOD_CHANNELPRESSURE = 13,
+		// Token: 0x040099F0 RID: 39408
+		FLUID_MOD_PITCHWHEEL,
+		// Token: 0x040099F1 RID: 39409
+		FLUID_MOD_PITCHWHEELSENS = 16
+	}
+}
